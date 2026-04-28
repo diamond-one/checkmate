@@ -1,0 +1,2289 @@
+[
+  {
+    "id": "intro-1",
+    "track": "daily",
+    "title": "I am Matt",
+    "emoji": "👋",
+    "minutes": 2,
+    "level": "A0",
+    "goal": "Introduce yourself and say you live in Prague.",
+    "grammar": "Jsem = I am. Bydlím = I live. Czech often drops “I”.",
+    "scene": "You meet someone new at a playground or skatepark.",
+    "phrases": [
+      {
+        "cz": "Jsem Matt.",
+        "en": "I am Matt.",
+        "note": "The shortest useful introduction."
+      },
+      {
+        "cz": "Jmenuju se Matt.",
+        "en": "My name is Matt.",
+        "note": "Neutral and natural."
+      },
+      {
+        "cz": "Bydlím v Praze.",
+        "en": "I live in Prague.",
+        "note": "v Praze = in Prague."
+      },
+      {
+        "cz": "Mám dceru.",
+        "en": "I have a daughter.",
+        "note": "Useful for family conversations."
+      }
+    ]
+  },
+  {
+    "id": "survival-1",
+    "track": "daily",
+    "title": "Repair Czech",
+    "emoji": "🛟",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Survive when someone speaks too quickly.",
+    "grammar": "Repair phrases keep the conversation alive.",
+    "scene": "A Czech person says something you partly understand.",
+    "phrases": [
+      {
+        "cz": "Nerozumím.",
+        "en": "I do not understand.",
+        "note": "Your most important beginner sentence."
+      },
+      {
+        "cz": "Pomalu, prosím.",
+        "en": "Slowly, please.",
+        "note": "Short and effective."
+      },
+      {
+        "cz": "Můžete to zopakovat?",
+        "en": "Can you repeat that?",
+        "note": "Formal and safe."
+      },
+      {
+        "cz": "Jak se řekne ___ česky?",
+        "en": "How do you say ___ in Czech?",
+        "note": "Use forever."
+      }
+    ]
+  },
+  {
+    "id": "numbers-1",
+    "track": "daily",
+    "title": "Numbers that stick",
+    "emoji": "🔢",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Understand prices, ages, and tram numbers.",
+    "grammar": "Numbers stick best through prices and real uses.",
+    "scene": "You hear a price in a shop.",
+    "phrases": [
+      {
+        "cz": "jedna",
+        "en": "one",
+        "note": "Number one."
+      },
+      {
+        "cz": "dva",
+        "en": "two",
+        "note": "Number two."
+      },
+      {
+        "cz": "pět",
+        "en": "five",
+        "note": "Number five."
+      },
+      {
+        "cz": "deset",
+        "en": "ten",
+        "note": "Number ten."
+      },
+      {
+        "cz": "Kolik to stojí?",
+        "en": "How much does it cost?",
+        "note": "Price question."
+      }
+    ]
+  },
+  {
+    "id": "formal-1",
+    "track": "daily",
+    "title": "Formal vs casual",
+    "emoji": "🤝",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Know when to use formal Czech.",
+    "grammar": "Use formal forms with strangers, officials, teachers, and older adults.",
+    "scene": "You switch between skatepark and office Czech.",
+    "phrases": [
+      {
+        "cz": "Ahoj.",
+        "en": "Hi.",
+        "note": "Casual."
+      },
+      {
+        "cz": "Dobrý den.",
+        "en": "Good day / hello.",
+        "note": "Formal and safe."
+      },
+      {
+        "cz": "Jak se máš?",
+        "en": "How are you?",
+        "note": "Casual."
+      },
+      {
+        "cz": "Jak se máte?",
+        "en": "How are you?",
+        "note": "Formal."
+      }
+    ]
+  },
+  {
+    "id": "cafe-1",
+    "track": "prague",
+    "title": "Prague café",
+    "emoji": "☕",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Order coffee politely.",
+    "grammar": "Dám si… means “I’ll have…” and sounds natural in a café.",
+    "scene": "The cashier asks what you want.",
+    "phrases": [
+      {
+        "cz": "Co si dáte?",
+        "en": "What will you have?",
+        "note": "Common café question."
+      },
+      {
+        "cz": "Dám si kafe, prosím.",
+        "en": "I’ll have a coffee, please.",
+        "note": "Natural Czech for ordering."
+      },
+      {
+        "cz": "Ještě vodu, prosím.",
+        "en": "Also water, please.",
+        "note": "Add something."
+      },
+      {
+        "cz": "Děkuju.",
+        "en": "Thank you.",
+        "note": "Also: díky = thanks."
+      }
+    ]
+  },
+  {
+    "id": "shop-1",
+    "track": "prague",
+    "title": "Small shop survival",
+    "emoji": "🥐",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Buy simple things and understand the cashier.",
+    "grammar": "Prosím can mean please, here you go, or what would you like.",
+    "scene": "You are buying bread or snacks.",
+    "phrases": [
+      {
+        "cz": "Jeden rohlík, prosím.",
+        "en": "One bread roll, please.",
+        "note": "A very Czech purchase."
+      },
+      {
+        "cz": "To je všechno.",
+        "en": "That is everything.",
+        "note": "End your order."
+      },
+      {
+        "cz": "Kartou, prosím.",
+        "en": "By card, please.",
+        "note": "Payment phrase."
+      },
+      {
+        "cz": "Účtenku?",
+        "en": "Receipt?",
+        "note": "Cashier question."
+      }
+    ]
+  },
+  {
+    "id": "metro-1",
+    "track": "prague",
+    "title": "Metro and tram",
+    "emoji": "🚇",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Recognize common transport language.",
+    "grammar": "First learn whole transport phrases.",
+    "scene": "You are on the metro.",
+    "phrases": [
+      {
+        "cz": "Příští stanice.",
+        "en": "Next station.",
+        "note": "Common announcement."
+      },
+      {
+        "cz": "Výstup.",
+        "en": "Exit.",
+        "note": "Seen on signs."
+      },
+      {
+        "cz": "Přestup.",
+        "en": "Transfer.",
+        "note": "Metro/tram vocabulary."
+      },
+      {
+        "cz": "Jedu na Anděl.",
+        "en": "I am going to Anděl.",
+        "note": "Replace Anděl with another stop."
+      }
+    ]
+  },
+  {
+    "id": "directions-1",
+    "track": "prague",
+    "title": "Where is it?",
+    "emoji": "🗺️",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Ask where something is.",
+    "grammar": "Kde je… = where is.",
+    "scene": "You need a toilet, exit, or tram stop.",
+    "phrases": [
+      {
+        "cz": "Kde je toaleta?",
+        "en": "Where is the toilet?",
+        "note": "Essential city Czech."
+      },
+      {
+        "cz": "Kde je metro?",
+        "en": "Where is the metro?",
+        "note": "Location question."
+      },
+      {
+        "cz": "Tady.",
+        "en": "Here.",
+        "note": "Pointing word."
+      },
+      {
+        "cz": "Tam.",
+        "en": "There.",
+        "note": "Pointing word."
+      }
+    ]
+  },
+  {
+    "id": "food-1",
+    "track": "prague",
+    "title": "Food basics",
+    "emoji": "🍽️",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Recognize food words and order simply.",
+    "grammar": "Dám si + item is a reusable restaurant pattern.",
+    "scene": "You are at a simple restaurant.",
+    "phrases": [
+      {
+        "cz": "Dám si vodu.",
+        "en": "I’ll have water.",
+        "note": "Ordering pattern."
+      },
+      {
+        "cz": "Dám si pivo.",
+        "en": "I’ll have beer.",
+        "note": "Common adult phrase."
+      },
+      {
+        "cz": "Máte menu?",
+        "en": "Do you have a menu?",
+        "note": "Formal."
+      },
+      {
+        "cz": "Dobrou chuť.",
+        "en": "Enjoy your meal.",
+        "note": "Common before eating."
+      }
+    ]
+  },
+  {
+    "id": "dad-home-1",
+    "track": "dad",
+    "title": "Dad Czech: at home",
+    "emoji": "🧸",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Use short useful phrases with your daughter.",
+    "grammar": "Short commands are natural with children.",
+    "scene": "You are at home with your daughter.",
+    "phrases": [
+      {
+        "cz": "Pojď sem.",
+        "en": "Come here.",
+        "note": "Useful at home or outside."
+      },
+      {
+        "cz": "Pozor.",
+        "en": "Careful.",
+        "note": "Very common."
+      },
+      {
+        "cz": "Ještě jednou.",
+        "en": "One more time / again.",
+        "note": "Great for games and books."
+      },
+      {
+        "cz": "Výborně!",
+        "en": "Excellent!",
+        "note": "Praise phrase."
+      }
+    ]
+  },
+  {
+    "id": "dad-routine-1",
+    "track": "dad",
+    "title": "Morning routine",
+    "emoji": "🧦",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Use Czech while getting dressed and leaving.",
+    "grammar": "Hotovo means done/finished.",
+    "scene": "You need to leave the house.",
+    "phrases": [
+      {
+        "cz": "Kde jsou boty?",
+        "en": "Where are the shoes?",
+        "note": "Plural: jsou = are."
+      },
+      {
+        "cz": "Obuj si boty.",
+        "en": "Put your shoes on.",
+        "note": "Parent command."
+      },
+      {
+        "cz": "Jdeme.",
+        "en": "Let’s go.",
+        "note": "Very common."
+      },
+      {
+        "cz": "Hotovo.",
+        "en": "Done.",
+        "note": "Household power word."
+      }
+    ]
+  },
+  {
+    "id": "book-1",
+    "track": "dad",
+    "title": "Children’s book: where is it?",
+    "emoji": "📚",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Read simple picture-book questions.",
+    "grammar": "To je… = this/that is. Kde je… = where is.",
+    "scene": "You read a picture book aloud.",
+    "phrases": [
+      {
+        "cz": "Kde je pejsek?",
+        "en": "Where is the dog?",
+        "note": "Picture-book pattern."
+      },
+      {
+        "cz": "Tady je.",
+        "en": "Here it is.",
+        "note": "Useful with objects and pictures."
+      },
+      {
+        "cz": "To je kočka.",
+        "en": "That is a cat.",
+        "note": "Picture description."
+      },
+      {
+        "cz": "To je auto.",
+        "en": "That is a car.",
+        "note": "Picture description."
+      }
+    ]
+  },
+  {
+    "id": "playground-1",
+    "track": "dad",
+    "title": "Playground Czech",
+    "emoji": "🛝",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Understand common playground Czech.",
+    "grammar": "Safety and routine phrases beat perfect endings early.",
+    "scene": "You are at a playground in Prague.",
+    "phrases": [
+      {
+        "cz": "Opatrně.",
+        "en": "Carefully.",
+        "note": "Softer than Pozor."
+      },
+      {
+        "cz": "Počkej.",
+        "en": "Wait.",
+        "note": "Very useful."
+      },
+      {
+        "cz": "Chceš vodu?",
+        "en": "Do you want water?",
+        "note": "Child-care question."
+      },
+      {
+        "cz": "Jsi v pořádku?",
+        "en": "Are you okay?",
+        "note": "Essential parent phrase."
+      }
+    ]
+  },
+  {
+    "id": "doctor-1",
+    "track": "dad",
+    "title": "Doctor basics",
+    "emoji": "🩺",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Handle simple health phrases for family life.",
+    "grammar": "Bolí mě… = my … hurts. Learn as a chunk.",
+    "scene": "You are at a doctor.",
+    "phrases": [
+      {
+        "cz": "Bolí mě hlava.",
+        "en": "My head hurts.",
+        "note": "Health phrase."
+      },
+      {
+        "cz": "Má teplotu.",
+        "en": "She/he has a temperature.",
+        "note": "Parent phrase."
+      },
+      {
+        "cz": "Potřebuju doktora.",
+        "en": "I need a doctor.",
+        "note": "Important phrase."
+      },
+      {
+        "cz": "Jsi nemocná?",
+        "en": "Are you sick?",
+        "note": "To a female child."
+      }
+    ]
+  },
+  {
+    "id": "skate-1",
+    "track": "skate",
+    "title": "Skatepark intro",
+    "emoji": "🛹",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Start a casual skatepark conversation.",
+    "grammar": "Use casual ty forms with peers at the skatepark.",
+    "scene": "You meet someone at a Prague skatepark.",
+    "phrases": [
+      {
+        "cz": "Ahoj.",
+        "en": "Hi.",
+        "note": "Casual greeting."
+      },
+      {
+        "cz": "Jezdíš tady často?",
+        "en": "Do you skate here often?",
+        "note": "Jezdíš works for skating/riding."
+      },
+      {
+        "cz": "Odkud jsi?",
+        "en": "Where are you from?",
+        "note": "Casual."
+      },
+      {
+        "cz": "Máš dobrý styl.",
+        "en": "You have good style.",
+        "note": "Natural compliment."
+      }
+    ]
+  },
+  {
+    "id": "skate-talk-1",
+    "track": "skate",
+    "title": "Talking tricks",
+    "emoji": "🛹",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Say simple things about skating.",
+    "grammar": "Umím = I can / I know how. Neumím = I cannot.",
+    "scene": "Someone asks what tricks you can do.",
+    "phrases": [
+      {
+        "cz": "Umím ollie.",
+        "en": "I can do an ollie.",
+        "note": "Use with tricks."
+      },
+      {
+        "cz": "Neumím kickflip.",
+        "en": "I can’t do a kickflip.",
+        "note": "Honest and useful."
+      },
+      {
+        "cz": "To bylo dobrý.",
+        "en": "That was good.",
+        "note": "Casual compliment."
+      },
+      {
+        "cz": "Zkusím to znovu.",
+        "en": "I’ll try it again.",
+        "note": "Useful self-talk."
+      }
+    ]
+  },
+  {
+    "id": "residency-1",
+    "track": "residency",
+    "title": "Personal information",
+    "emoji": "📝",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Answer basic personal-information questions.",
+    "grammar": "Formal questions use -te forms.",
+    "scene": "You are answering official questions.",
+    "phrases": [
+      {
+        "cz": "Jak se jmenujete?",
+        "en": "What is your name?",
+        "note": "Formal question."
+      },
+      {
+        "cz": "Jmenuju se Matt.",
+        "en": "My name is Matt.",
+        "note": "Neutral answer."
+      },
+      {
+        "cz": "Kde bydlíte?",
+        "en": "Where do you live?",
+        "note": "Formal question."
+      },
+      {
+        "cz": "Bydlím v Praze.",
+        "en": "I live in Prague.",
+        "note": "Core answer."
+      }
+    ]
+  },
+  {
+    "id": "residency-2",
+    "track": "residency",
+    "title": "Forms and offices",
+    "emoji": "🏢",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Recognize basic official vocabulary.",
+    "grammar": "Learn official words by sight first.",
+    "scene": "You are filling a form.",
+    "phrases": [
+      {
+        "cz": "jméno",
+        "en": "first name / name",
+        "note": "Form vocabulary."
+      },
+      {
+        "cz": "příjmení",
+        "en": "surname",
+        "note": "Form vocabulary."
+      },
+      {
+        "cz": "adresa",
+        "en": "address",
+        "note": "Form vocabulary."
+      },
+      {
+        "cz": "datum narození",
+        "en": "date of birth",
+        "note": "Form vocabulary."
+      },
+      {
+        "cz": "podpis",
+        "en": "signature",
+        "note": "Form vocabulary."
+      }
+    ]
+  },
+  {
+    "id": "residency-3",
+    "track": "residency",
+    "title": "Appointments",
+    "emoji": "📅",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Understand simple appointment language.",
+    "grammar": "Mám = I have. Termín = appointment.",
+    "scene": "You confirm an appointment.",
+    "phrases": [
+      {
+        "cz": "Mám termín.",
+        "en": "I have an appointment.",
+        "note": "Useful at reception."
+      },
+      {
+        "cz": "V kolik hodin?",
+        "en": "At what time?",
+        "note": "Time question."
+      },
+      {
+        "cz": "Dnes.",
+        "en": "Today.",
+        "note": "Basic time word."
+      },
+      {
+        "cz": "Zítra.",
+        "en": "Tomorrow.",
+        "note": "Basic time word."
+      }
+    ]
+  },
+  {
+    "id": "sound-1",
+    "track": "sound",
+    "title": "Czech sound: ch",
+    "emoji": "🔊",
+    "minutes": 2,
+    "level": "A0",
+    "goal": "Refresh the Czech ch sound.",
+    "grammar": "Czech ch is one sound, like Scottish loch.",
+    "scene": "Sound gym.",
+    "phrases": [
+      {
+        "cz": "chleba",
+        "en": "bread",
+        "note": "Practice ch."
+      },
+      {
+        "cz": "Praha",
+        "en": "Prague",
+        "note": "Compare h and ch later."
+      },
+      {
+        "cz": "trochu",
+        "en": "a little",
+        "note": "Common word with ch."
+      },
+      {
+        "cz": "Chci kafe.",
+        "en": "I want coffee.",
+        "note": "Direct but useful."
+      }
+    ]
+  },
+  {
+    "id": "sound-2",
+    "track": "sound",
+    "title": "Long vowels matter",
+    "emoji": "🎵",
+    "minutes": 2,
+    "level": "A0",
+    "goal": "Hear and produce Czech vowel length.",
+    "grammar": "Long marks change pronunciation and sometimes meaning.",
+    "scene": "Sound gym.",
+    "phrases": [
+      {
+        "cz": "á",
+        "en": "long a",
+        "note": "Hold it longer."
+      },
+      {
+        "cz": "í",
+        "en": "long i",
+        "note": "Hold it longer."
+      },
+      {
+        "cz": "ů",
+        "en": "long u",
+        "note": "Same sound length as ú."
+      },
+      {
+        "cz": "Dám si kafe.",
+        "en": "I’ll have coffee.",
+        "note": "Dám has long á."
+      }
+    ]
+  },
+  {
+    "id": "sound-3",
+    "track": "sound",
+    "title": "Meet ř gently",
+    "emoji": "ř",
+    "minutes": 2,
+    "level": "A0",
+    "goal": "Start noticing and attempting ř.",
+    "grammar": "The goal is brave attempts, not perfection.",
+    "scene": "Sound gym.",
+    "phrases": [
+      {
+        "cz": "tři",
+        "en": "three",
+        "note": "High-frequency ř word."
+      },
+      {
+        "cz": "dobře",
+        "en": "good / well / okay",
+        "note": "Very useful."
+      },
+      {
+        "cz": "řekne",
+        "en": "says / will say",
+        "note": "In Jak se řekne…?"
+      },
+      {
+        "cz": "Dobrý večer.",
+        "en": "Good evening.",
+        "note": "Czech rhythm."
+      }
+    ]
+  },
+  {
+    "id": "weather-1",
+    "track": "daily",
+    "title": "Weather small talk",
+    "emoji": "🌦️",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Say basic weather comments.",
+    "grammar": "Je = it is. Dnes je… = today it is.",
+    "scene": "Small talk with a parent or skater.",
+    "phrases": [
+      {
+        "cz": "Dnes je hezky.",
+        "en": "It is nice today.",
+        "note": "Small talk."
+      },
+      {
+        "cz": "Je zima.",
+        "en": "It is cold.",
+        "note": "Weather/body feeling."
+      },
+      {
+        "cz": "Prší.",
+        "en": "It is raining.",
+        "note": "Useful in Prague."
+      },
+      {
+        "cz": "Je teplo.",
+        "en": "It is warm.",
+        "note": "Weather word."
+      }
+    ]
+  },
+  {
+    "id": "time-1",
+    "track": "daily",
+    "title": "Time basics",
+    "emoji": "⏰",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Understand simple times.",
+    "grammar": "V kolik = at what time.",
+    "scene": "Planning a pickup or appointment.",
+    "phrases": [
+      {
+        "cz": "Kolik je hodin?",
+        "en": "What time is it?",
+        "note": "Time question."
+      },
+      {
+        "cz": "Je deset.",
+        "en": "It is ten.",
+        "note": "Simple answer."
+      },
+      {
+        "cz": "V pět hodin.",
+        "en": "At five o’clock.",
+        "note": "Scheduling."
+      },
+      {
+        "cz": "Teď nemůžu.",
+        "en": "I can’t now.",
+        "note": "Useful refusal."
+      }
+    ]
+  },
+  {
+    "id": "parents-1",
+    "track": "dad",
+    "title": "Talking to parents",
+    "emoji": "👨‍👩‍👧",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Handle simple parent small talk.",
+    "grammar": "Mluvíte anglicky? is useful but should not be the only tool.",
+    "scene": "You meet another parent.",
+    "phrases": [
+      {
+        "cz": "Mluvíte anglicky?",
+        "en": "Do you speak English?",
+        "note": "Formal."
+      },
+      {
+        "cz": "Moje dcera se jmenuje…",
+        "en": "My daughter’s name is…",
+        "note": "Family intro."
+      },
+      {
+        "cz": "Kolik jí je?",
+        "en": "How old is she?",
+        "note": "About a girl."
+      },
+      {
+        "cz": "Jsme tady často.",
+        "en": "We are here often.",
+        "note": "Playground phrase."
+      }
+    ]
+  },
+  {
+    "id": "school-1",
+    "track": "dad",
+    "title": "School and daycare",
+    "emoji": "🎒",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Recognize school basics.",
+    "grammar": "Školka = kindergarten/preschool. Škola = school.",
+    "scene": "You read a school message.",
+    "phrases": [
+      {
+        "cz": "školka",
+        "en": "kindergarten / preschool",
+        "note": "Key word."
+      },
+      {
+        "cz": "škola",
+        "en": "school",
+        "note": "Key word."
+      },
+      {
+        "cz": "učitelka",
+        "en": "female teacher",
+        "note": "Common in school context."
+      },
+      {
+        "cz": "domácí úkol",
+        "en": "homework",
+        "note": "For later school life."
+      }
+    ]
+  },
+  {
+    "id": "book-2",
+    "track": "dad",
+    "title": "Bedtime book phrases",
+    "emoji": "🌙",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Read and repeat simple bedtime phrases.",
+    "grammar": "Spát = to sleep. Dobrou noc = good night.",
+    "scene": "Bedtime with a book.",
+    "phrases": [
+      {
+        "cz": "Dobrou noc.",
+        "en": "Good night.",
+        "note": "Bedtime phrase."
+      },
+      {
+        "cz": "Jdeme spát.",
+        "en": "Let’s go to sleep.",
+        "note": "Routine."
+      },
+      {
+        "cz": "Je čas spát.",
+        "en": "It is time to sleep.",
+        "note": "Routine."
+      },
+      {
+        "cz": "Přečteme knížku.",
+        "en": "We will read a book.",
+        "note": "Parent phrase."
+      }
+    ]
+  },
+  {
+    "id": "tram-2",
+    "track": "prague",
+    "title": "Buying a ticket",
+    "emoji": "🎫",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Understand ticket language.",
+    "grammar": "Jízdenka = ticket. Platí = valid.",
+    "scene": "Transport situation.",
+    "phrases": [
+      {
+        "cz": "jízdenka",
+        "en": "ticket",
+        "note": "Transport word."
+      },
+      {
+        "cz": "Kde koupím jízdenku?",
+        "en": "Where can I buy a ticket?",
+        "note": "Useful question."
+      },
+      {
+        "cz": "Platí třicet minut.",
+        "en": "It is valid for thirty minutes.",
+        "note": "Ticket language."
+      },
+      {
+        "cz": "Mám lítačku.",
+        "en": "I have a Lítačka pass.",
+        "note": "Prague specific."
+      }
+    ]
+  },
+  {
+    "id": "restaurant-2",
+    "track": "prague",
+    "title": "Restaurant basics",
+    "emoji": "🍲",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Ask for the bill and understand service questions.",
+    "grammar": "Účet = bill. Zaplatit = to pay.",
+    "scene": "A restaurant meal.",
+    "phrases": [
+      {
+        "cz": "Účet, prosím.",
+        "en": "The bill, please.",
+        "note": "High value."
+      },
+      {
+        "cz": "Chci zaplatit.",
+        "en": "I want to pay.",
+        "note": "Direct but useful."
+      },
+      {
+        "cz": "Dáte si něco k pití?",
+        "en": "Will you have something to drink?",
+        "note": "Common server question."
+      },
+      {
+        "cz": "Máte něco pro děti?",
+        "en": "Do you have something for children?",
+        "note": "Family restaurant phrase."
+      }
+    ]
+  },
+  {
+    "id": "skate-plan-1",
+    "track": "skate",
+    "title": "Making skate plans",
+    "emoji": "📍",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Make a simple plan to skate.",
+    "grammar": "Kdy = when. Kde = where.",
+    "scene": "Talking to a skater.",
+    "phrases": [
+      {
+        "cz": "Kdy jdeš jezdit?",
+        "en": "When are you going skating?",
+        "note": "Casual."
+      },
+      {
+        "cz": "Kde je dobrý spot?",
+        "en": "Where is a good spot?",
+        "note": "Skate context."
+      },
+      {
+        "cz": "Můžeme jít spolu.",
+        "en": "We can go together.",
+        "note": "Making plans."
+      },
+      {
+        "cz": "Zítra nemůžu.",
+        "en": "I can’t tomorrow.",
+        "note": "Scheduling."
+      }
+    ]
+  },
+  {
+    "id": "residency-writing-1",
+    "track": "residency",
+    "title": "Short written message",
+    "emoji": "✍️",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Write a simple official message.",
+    "grammar": "Prosím o… = I request / please for…",
+    "scene": "Simple message practice.",
+    "phrases": [
+      {
+        "cz": "Dobrý den,",
+        "en": "Hello,",
+        "note": "Formal opening."
+      },
+      {
+        "cz": "Prosím o termín.",
+        "en": "I would like an appointment.",
+        "note": "Office message."
+      },
+      {
+        "cz": "Děkuji.",
+        "en": "Thank you.",
+        "note": "Formal spelling."
+      },
+      {
+        "cz": "S pozdravem",
+        "en": "Regards",
+        "note": "Formal closing."
+      }
+    ]
+  },
+  {
+    "id": "case-place-1",
+    "track": "daily",
+    "title": "In, to, from Prague",
+    "emoji": "🧭",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Notice Czech place changes without panic.",
+    "grammar": "Praha changes: v Praze, do Prahy, z Prahy.",
+    "scene": "Talking about where you live and go.",
+    "phrases": [
+      {
+        "cz": "Praha",
+        "en": "Prague",
+        "note": "Base form."
+      },
+      {
+        "cz": "v Praze",
+        "en": "in Prague",
+        "note": "Where."
+      },
+      {
+        "cz": "do Prahy",
+        "en": "to Prague",
+        "note": "Direction to."
+      },
+      {
+        "cz": "z Prahy",
+        "en": "from Prague",
+        "note": "Origin."
+      }
+    ]
+  },
+  {
+    "id": "intro-2",
+    "track": "daily",
+    "title": "Where I am from",
+    "emoji": "🌍",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Say where you are from and where you live now.",
+    "grammar": "Jsem z… = I am from…; teď = now.",
+    "scene": "Someone asks about your background.",
+    "phrases": [
+      {
+        "cz": "Jsem z Anglie.",
+        "en": "I am from England.",
+        "note": "Swap in your country."
+      },
+      {
+        "cz": "Teď bydlím v Praze.",
+        "en": "Now I live in Prague.",
+        "note": "Useful settling-in sentence."
+      },
+      {
+        "cz": "Moje rodina je tady.",
+        "en": "My family is here.",
+        "note": "Simple family sentence."
+      },
+      {
+        "cz": "Učím se česky.",
+        "en": "I am learning Czech.",
+        "note": "A powerful social phrase."
+      }
+    ]
+  },
+  {
+    "id": "daily-questions-1",
+    "track": "daily",
+    "title": "Core questions",
+    "emoji": "❓",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Recognize the questions people ask beginners.",
+    "grammar": "Question words: kdo, kde, co, jak.",
+    "scene": "A Czech person asks you simple questions.",
+    "phrases": [
+      {
+        "cz": "Kdo jste?",
+        "en": "Who are you?",
+        "note": "Formal."
+      },
+      {
+        "cz": "Kde bydlíte?",
+        "en": "Where do you live?",
+        "note": "Formal."
+      },
+      {
+        "cz": "Co děláte?",
+        "en": "What do you do?",
+        "note": "Can mean work/activity."
+      },
+      {
+        "cz": "Jak se máte?",
+        "en": "How are you?",
+        "note": "Formal and safe."
+      }
+    ]
+  },
+  {
+    "id": "daily-answers-1",
+    "track": "daily",
+    "title": "Core answers",
+    "emoji": "✅",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Answer simple questions without freezing.",
+    "grammar": "Short answers are enough at the beginning.",
+    "scene": "You answer a simple conversation.",
+    "phrases": [
+      {
+        "cz": "Jsem v pohodě.",
+        "en": "I am okay.",
+        "note": "Casual but common."
+      },
+      {
+        "cz": "Pracuju z domova.",
+        "en": "I work from home.",
+        "note": "Very relevant for you."
+      },
+      {
+        "cz": "Mluvím trochu česky.",
+        "en": "I speak a little Czech.",
+        "note": "Sets expectations."
+      },
+      {
+        "cz": "Prosím ještě jednou.",
+        "en": "One more time, please.",
+        "note": "Repair phrase."
+      }
+    ]
+  },
+  {
+    "id": "daily-negatives-1",
+    "track": "daily",
+    "title": "No, not yet",
+    "emoji": "🚦",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Say no, not yet, and I do not have.",
+    "grammar": "Nemám = I do not have. Ještě ne = not yet.",
+    "scene": "You need to answer honestly in simple Czech.",
+    "phrases": [
+      {
+        "cz": "Nevím.",
+        "en": "I do not know.",
+        "note": "High-frequency survival phrase."
+      },
+      {
+        "cz": "Nemám.",
+        "en": "I do not have.",
+        "note": "Short answer."
+      },
+      {
+        "cz": "Ještě ne.",
+        "en": "Not yet.",
+        "note": "Very useful."
+      },
+      {
+        "cz": "To není moje.",
+        "en": "That is not mine.",
+        "note": "Practical sentence."
+      }
+    ]
+  },
+  {
+    "id": "numbers-2",
+    "track": "daily",
+    "title": "Numbers 11–100",
+    "emoji": "🔢",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Understand basic prices and ages beyond ten.",
+    "grammar": "Czech numbers become easier when attached to money and ages.",
+    "scene": "You hear prices in a shop.",
+    "phrases": [
+      {
+        "cz": "jedenáct",
+        "en": "eleven",
+        "note": "Number 11."
+      },
+      {
+        "cz": "dvacet",
+        "en": "twenty",
+        "note": "Number 20."
+      },
+      {
+        "cz": "padesát",
+        "en": "fifty",
+        "note": "Number 50."
+      },
+      {
+        "cz": "sto korun",
+        "en": "one hundred crowns",
+        "note": "Common price chunk."
+      }
+    ]
+  },
+  {
+    "id": "time-2",
+    "track": "daily",
+    "title": "Today and tomorrow",
+    "emoji": "📅",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Talk about today, tomorrow, and yesterday.",
+    "grammar": "Dnes, zítra, včera are core time anchors.",
+    "scene": "You arrange a simple plan.",
+    "phrases": [
+      {
+        "cz": "dnes",
+        "en": "today",
+        "note": "Time anchor."
+      },
+      {
+        "cz": "zítra",
+        "en": "tomorrow",
+        "note": "Time anchor."
+      },
+      {
+        "cz": "včera",
+        "en": "yesterday",
+        "note": "Time anchor."
+      },
+      {
+        "cz": "Mám čas zítra.",
+        "en": "I have time tomorrow.",
+        "note": "Useful planning phrase."
+      }
+    ]
+  },
+  {
+    "id": "grammar-place-2",
+    "track": "daily",
+    "title": "To, in, from Prague",
+    "emoji": "🧭",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Notice Czech place endings through Prague.",
+    "grammar": "Praha changes: v Praze, do Prahy, z Prahy.",
+    "scene": "You talk about movement and location.",
+    "phrases": [
+      {
+        "cz": "Praha je krásná.",
+        "en": "Prague is beautiful.",
+        "note": "Base form."
+      },
+      {
+        "cz": "Bydlím v Praze.",
+        "en": "I live in Prague.",
+        "note": "In Prague."
+      },
+      {
+        "cz": "Jedu do Prahy.",
+        "en": "I am going to Prague.",
+        "note": "To Prague."
+      },
+      {
+        "cz": "Jsem z Prahy.",
+        "en": "I am from Prague.",
+        "note": "From Prague."
+      }
+    ]
+  },
+  {
+    "id": "grammar-gender-1",
+    "track": "daily",
+    "title": "Gender without panic",
+    "emoji": "⚙️",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Notice masculine, feminine, and neuter nouns.",
+    "grammar": "Gender affects endings, but learn useful chunks first.",
+    "scene": "You describe simple things.",
+    "phrases": [
+      {
+        "cz": "ten pes",
+        "en": "the dog",
+        "note": "Masculine."
+      },
+      {
+        "cz": "ta kočka",
+        "en": "the cat",
+        "note": "Feminine."
+      },
+      {
+        "cz": "to auto",
+        "en": "the car",
+        "note": "Neuter."
+      },
+      {
+        "cz": "To je dobré.",
+        "en": "That is good.",
+        "note": "Useful neutral phrase."
+      }
+    ]
+  },
+  {
+    "id": "grammar-verbs-1",
+    "track": "daily",
+    "title": "I want, I have, I need",
+    "emoji": "🔧",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Use three power verbs.",
+    "grammar": "Chci, mám, potřebuju carry many beginner conversations.",
+    "scene": "You express needs quickly.",
+    "phrases": [
+      {
+        "cz": "Chci vodu.",
+        "en": "I want water.",
+        "note": "Direct."
+      },
+      {
+        "cz": "Mám vodu.",
+        "en": "I have water.",
+        "note": "Possession."
+      },
+      {
+        "cz": "Potřebuju vodu.",
+        "en": "I need water.",
+        "note": "Need."
+      },
+      {
+        "cz": "Dám si vodu.",
+        "en": "I will have water.",
+        "note": "Polite ordering."
+      }
+    ]
+  },
+  {
+    "id": "prague-ticket-1",
+    "track": "prague",
+    "title": "Buying tickets",
+    "emoji": "🎫",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Ask about tickets and public transport passes.",
+    "grammar": "Potřebuju = I need. Jízdenka = ticket.",
+    "scene": "You need a ticket or Lítačka help.",
+    "phrases": [
+      {
+        "cz": "Potřebuju jízdenku.",
+        "en": "I need a ticket.",
+        "note": "Transport phrase."
+      },
+      {
+        "cz": "Mám lítačku.",
+        "en": "I have a Lítačka pass.",
+        "note": "Prague-specific."
+      },
+      {
+        "cz": "Kde koupím jízdenku?",
+        "en": "Where do I buy a ticket?",
+        "note": "Useful question."
+      },
+      {
+        "cz": "Platí to tady?",
+        "en": "Is this valid here?",
+        "note": "Practical travel phrase."
+      }
+    ]
+  },
+  {
+    "id": "prague-signs-1",
+    "track": "prague",
+    "title": "Reading signs",
+    "emoji": "🚪",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Understand signs around Prague.",
+    "grammar": "Many signs are noun chunks. Learn them whole first.",
+    "scene": "You see signs in a shop, metro, or building.",
+    "phrases": [
+      {
+        "cz": "Vchod",
+        "en": "Entrance",
+        "note": "Seen on signs."
+      },
+      {
+        "cz": "Východ",
+        "en": "Exit",
+        "note": "Do not confuse with vchod."
+      },
+      {
+        "cz": "Zavřeno",
+        "en": "Closed",
+        "note": "Important sign."
+      },
+      {
+        "cz": "Otevřeno",
+        "en": "Open",
+        "note": "Important sign."
+      }
+    ]
+  },
+  {
+    "id": "prague-restaurant-1",
+    "track": "prague",
+    "title": "Restaurant basics",
+    "emoji": "🍽️",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Order, ask for the bill, and close politely.",
+    "grammar": "Účet, prosím = the bill, please.",
+    "scene": "You eat at a simple Prague restaurant.",
+    "phrases": [
+      {
+        "cz": "Máte volný stůl?",
+        "en": "Do you have a free table?",
+        "note": "Restaurant opener."
+      },
+      {
+        "cz": "Dám si tohle.",
+        "en": "I will have this.",
+        "note": "Pointing phrase."
+      },
+      {
+        "cz": "Účet, prosím.",
+        "en": "The bill, please.",
+        "note": "Essential."
+      },
+      {
+        "cz": "Bylo to výborné.",
+        "en": "It was excellent.",
+        "note": "Polite feedback."
+      }
+    ]
+  },
+  {
+    "id": "prague-pharmacy-1",
+    "track": "prague",
+    "title": "Pharmacy basics",
+    "emoji": "💊",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Ask for simple pharmacy help.",
+    "grammar": "Potřebuju něco na… = I need something for…",
+    "scene": "You are at a pharmacy.",
+    "phrases": [
+      {
+        "cz": "Potřebuju něco na bolest.",
+        "en": "I need something for pain.",
+        "note": "Pharmacy phrase."
+      },
+      {
+        "cz": "Máte něco pro děti?",
+        "en": "Do you have something for children?",
+        "note": "Parent phrase."
+      },
+      {
+        "cz": "Jak se to bere?",
+        "en": "How is this taken?",
+        "note": "Medicine question."
+      },
+      {
+        "cz": "Děkuju za pomoc.",
+        "en": "Thank you for the help.",
+        "note": "Polite close."
+      }
+    ]
+  },
+  {
+    "id": "prague-phone-1",
+    "track": "prague",
+    "title": "Phone and delivery",
+    "emoji": "📱",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Handle simple delivery/phone phrases.",
+    "grammar": "Adresa = address; telefon = phone.",
+    "scene": "You give simple delivery information.",
+    "phrases": [
+      {
+        "cz": "Moje adresa je…",
+        "en": "My address is…",
+        "note": "Delivery/residency phrase."
+      },
+      {
+        "cz": "Telefonní číslo je…",
+        "en": "The phone number is…",
+        "note": "Official phrase."
+      },
+      {
+        "cz": "Jsem doma.",
+        "en": "I am at home.",
+        "note": "Delivery phrase."
+      },
+      {
+        "cz": "Můžete zavolat?",
+        "en": "Can you call?",
+        "note": "Useful request."
+      }
+    ]
+  },
+  {
+    "id": "prague-weather-2",
+    "track": "prague",
+    "title": "Weather outside",
+    "emoji": "🌦️",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Talk about simple weather.",
+    "grammar": "Je + adjective describes weather.",
+    "scene": "Small talk or deciding what to wear.",
+    "phrases": [
+      {
+        "cz": "Je zima.",
+        "en": "It is cold.",
+        "note": "Very useful in Czechia."
+      },
+      {
+        "cz": "Je teplo.",
+        "en": "It is warm.",
+        "note": "Weather phrase."
+      },
+      {
+        "cz": "Prší.",
+        "en": "It is raining.",
+        "note": "Common."
+      },
+      {
+        "cz": "Sněží.",
+        "en": "It is snowing.",
+        "note": "Winter phrase."
+      }
+    ]
+  },
+  {
+    "id": "culture-1",
+    "track": "prague",
+    "title": "Politeness in Prague",
+    "emoji": "🎭",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Know when Czech directness is normal.",
+    "grammar": "Formal Czech is safe with strangers; casual Czech is fine with peers.",
+    "scene": "You move between office, shop, and skatepark.",
+    "phrases": [
+      {
+        "cz": "Dobrý den.",
+        "en": "Good day.",
+        "note": "Use with strangers."
+      },
+      {
+        "cz": "Na shledanou.",
+        "en": "Goodbye.",
+        "note": "Formal goodbye."
+      },
+      {
+        "cz": "Ahoj.",
+        "en": "Hi / bye.",
+        "note": "Use with friends/peers."
+      },
+      {
+        "cz": "Díky.",
+        "en": "Thanks.",
+        "note": "Casual thanks."
+      }
+    ]
+  },
+  {
+    "id": "dad-food-1",
+    "track": "dad",
+    "title": "Food with your daughter",
+    "emoji": "🍎",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Ask simple food questions at home.",
+    "grammar": "Chceš…? = do you want…?",
+    "scene": "You are feeding your daughter.",
+    "phrases": [
+      {
+        "cz": "Chceš jablko?",
+        "en": "Do you want an apple?",
+        "note": "Child question."
+      },
+      {
+        "cz": "Máš hlad?",
+        "en": "Are you hungry?",
+        "note": "Core parent phrase."
+      },
+      {
+        "cz": "Máš žízeň?",
+        "en": "Are you thirsty?",
+        "note": "Core parent phrase."
+      },
+      {
+        "cz": "Jez pomalu.",
+        "en": "Eat slowly.",
+        "note": "Parent command."
+      }
+    ]
+  },
+  {
+    "id": "dad-bedtime-1",
+    "track": "dad",
+    "title": "Bedtime Czech",
+    "emoji": "🌙",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Use bedtime phrases.",
+    "grammar": "Jdeme + infinitive/phrase is useful: let’s go…",
+    "scene": "You are starting bedtime.",
+    "phrases": [
+      {
+        "cz": "Je čas spát.",
+        "en": "It is time to sleep.",
+        "note": "Bedtime phrase."
+      },
+      {
+        "cz": "Dobrou noc.",
+        "en": "Good night.",
+        "note": "Essential."
+      },
+      {
+        "cz": "Přečteme knížku.",
+        "en": "We will read a book.",
+        "note": "Parent phrase."
+      },
+      {
+        "cz": "Zhasneme světlo.",
+        "en": "We will turn off the light.",
+        "note": "Bedtime routine."
+      }
+    ]
+  },
+  {
+    "id": "dad-emotions-1",
+    "track": "dad",
+    "title": "Feelings",
+    "emoji": "💛",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Understand and ask about feelings.",
+    "grammar": "Jsi…? = are you…? to one person.",
+    "scene": "Your child is upset or excited.",
+    "phrases": [
+      {
+        "cz": "Jsi smutná?",
+        "en": "Are you sad?",
+        "note": "To a girl."
+      },
+      {
+        "cz": "Jsi unavená?",
+        "en": "Are you tired?",
+        "note": "To a girl."
+      },
+      {
+        "cz": "Máš radost?",
+        "en": "Are you happy?",
+        "note": "Literally: do you have joy?"
+      },
+      {
+        "cz": "To je v pořádku.",
+        "en": "That is okay.",
+        "note": "Reassuring phrase."
+      }
+    ]
+  },
+  {
+    "id": "dad-school-2",
+    "track": "dad",
+    "title": "Daycare and school messages",
+    "emoji": "🏫",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Understand basic school/daycare messages.",
+    "grammar": "Dnes = today; prosíme = please/we ask.",
+    "scene": "You read or hear a short message from school.",
+    "phrases": [
+      {
+        "cz": "Dnes jdeme ven.",
+        "en": "Today we are going outside.",
+        "note": "School/daycare phrase."
+      },
+      {
+        "cz": "Přineste oblečení.",
+        "en": "Bring clothes.",
+        "note": "Formal instruction."
+      },
+      {
+        "cz": "Prosíme o podpis.",
+        "en": "Please provide a signature.",
+        "note": "Official school phrase."
+      },
+      {
+        "cz": "Zítra je výlet.",
+        "en": "Tomorrow is a trip.",
+        "note": "School phrase."
+      }
+    ]
+  },
+  {
+    "id": "dad-book-3",
+    "track": "dad",
+    "title": "Children’s book: animals",
+    "emoji": "🐶",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Read simple animal sentences aloud.",
+    "grammar": "To je… works with picture-book nouns.",
+    "scene": "You read a picture book with animals.",
+    "phrases": [
+      {
+        "cz": "To je pejsek.",
+        "en": "That is a dog.",
+        "note": "Picture-book sentence."
+      },
+      {
+        "cz": "Pejsek běží.",
+        "en": "The dog is running.",
+        "note": "Simple action."
+      },
+      {
+        "cz": "Kočka spí.",
+        "en": "The cat is sleeping.",
+        "note": "Simple action."
+      },
+      {
+        "cz": "Kde je myš?",
+        "en": "Where is the mouse?",
+        "note": "Picture-book question."
+      }
+    ]
+  },
+  {
+    "id": "dad-playdate-1",
+    "track": "dad",
+    "title": "Playdate basics",
+    "emoji": "🧃",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Talk to another parent about kids playing.",
+    "grammar": "Může…? = can…?",
+    "scene": "You arrange a simple playdate.",
+    "phrases": [
+      {
+        "cz": "Může si hrát?",
+        "en": "Can she play?",
+        "note": "Playground phrase."
+      },
+      {
+        "cz": "Jak se jmenuje vaše dítě?",
+        "en": "What is your child’s name?",
+        "note": "Formal parent question."
+      },
+      {
+        "cz": "Jsme tady často.",
+        "en": "We are here often.",
+        "note": "Small talk."
+      },
+      {
+        "cz": "Musíme jít domů.",
+        "en": "We have to go home.",
+        "note": "Ending phrase."
+      }
+    ]
+  },
+  {
+    "id": "skate-spot-1",
+    "track": "skate",
+    "title": "Finding skate spots",
+    "emoji": "📍",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Ask where people skate.",
+    "grammar": "Kam chodíš jezdit? = where do you go to skate/ride?",
+    "scene": "You meet a skater and ask about spots.",
+    "phrases": [
+      {
+        "cz": "Kde tady je dobrý spot?",
+        "en": "Where is a good spot here?",
+        "note": "Skate phrase."
+      },
+      {
+        "cz": "Kam chodíš jezdit?",
+        "en": "Where do you go skating?",
+        "note": "Casual."
+      },
+      {
+        "cz": "Je to daleko?",
+        "en": "Is it far?",
+        "note": "Useful follow-up."
+      },
+      {
+        "cz": "Můžu jít s vámi?",
+        "en": "Can I go with you?",
+        "note": "Social phrase."
+      }
+    ]
+  },
+  {
+    "id": "skate-compliments-1",
+    "track": "skate",
+    "title": "Compliments and reactions",
+    "emoji": "🔥",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "React naturally at the skatepark.",
+    "grammar": "Short reactions matter more than grammar.",
+    "scene": "You watch someone land a trick.",
+    "phrases": [
+      {
+        "cz": "Hezký!",
+        "en": "Nice!",
+        "note": "Casual reaction."
+      },
+      {
+        "cz": "Dobrý trik!",
+        "en": "Good trick!",
+        "note": "Compliment."
+      },
+      {
+        "cz": "To bylo čistý.",
+        "en": "That was clean.",
+        "note": "Casual/skate style."
+      },
+      {
+        "cz": "Ještě jednou!",
+        "en": "Again!",
+        "note": "Encouraging phrase."
+      }
+    ]
+  },
+  {
+    "id": "skate-plans-2",
+    "track": "skate",
+    "title": "Making plans",
+    "emoji": "🗓️",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Make a simple plan to skate again.",
+    "grammar": "Půjdeš…? = will you go…?",
+    "scene": "You want to meet at the skatepark again.",
+    "phrases": [
+      {
+        "cz": "Půjdeš zítra jezdit?",
+        "en": "Will you go skating tomorrow?",
+        "note": "Casual plan."
+      },
+      {
+        "cz": "V kolik?",
+        "en": "At what time?",
+        "note": "Planning phrase."
+      },
+      {
+        "cz": "Mám čas večer.",
+        "en": "I have time in the evening.",
+        "note": "Planning phrase."
+      },
+      {
+        "cz": "Napíšeme si.",
+        "en": "We will text each other.",
+        "note": "Social close."
+      }
+    ]
+  },
+  {
+    "id": "skate-smalltalk-1",
+    "track": "skate",
+    "title": "Small talk at the park",
+    "emoji": "🛹",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Keep a casual conversation alive.",
+    "grammar": "Ty forms are normal with peers.",
+    "scene": "You are resting between attempts.",
+    "phrases": [
+      {
+        "cz": "Jak dlouho jezdíš?",
+        "en": "How long have you been skating?",
+        "note": "Casual question."
+      },
+      {
+        "cz": "Jezdím dlouho.",
+        "en": "I have skated for a long time.",
+        "note": "Simple answer."
+      },
+      {
+        "cz": "Jsem začátečník v češtině.",
+        "en": "I am a beginner in Czech.",
+        "note": "Useful self-label."
+      },
+      {
+        "cz": "Čeština je těžká.",
+        "en": "Czech is hard.",
+        "note": "Relatable."
+      }
+    ]
+  },
+  {
+    "id": "residency-personal-1",
+    "track": "residency",
+    "title": "Personal details",
+    "emoji": "🪪",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Answer basic official personal questions.",
+    "grammar": "Official Czech often uses formal you.",
+    "scene": "You are at an office.",
+    "phrases": [
+      {
+        "cz": "Jméno a příjmení.",
+        "en": "First name and surname.",
+        "note": "Form phrase."
+      },
+      {
+        "cz": "Datum narození.",
+        "en": "Date of birth.",
+        "note": "Form phrase."
+      },
+      {
+        "cz": "Státní příslušnost.",
+        "en": "Nationality.",
+        "note": "Official phrase."
+      },
+      {
+        "cz": "Adresa pobytu.",
+        "en": "Residence address.",
+        "note": "Residency phrase."
+      }
+    ]
+  },
+  {
+    "id": "residency-office-1",
+    "track": "residency",
+    "title": "At the office",
+    "emoji": "🏢",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Use simple office Czech politely.",
+    "grammar": "Mám + noun = I have…; potřebuju = I need…",
+    "scene": "You handle an appointment.",
+    "phrases": [
+      {
+        "cz": "Mám termín.",
+        "en": "I have an appointment.",
+        "note": "Official phrase."
+      },
+      {
+        "cz": "Potřebuju poradit.",
+        "en": "I need advice/help.",
+        "note": "Useful request."
+      },
+      {
+        "cz": "Tady jsou dokumenty.",
+        "en": "Here are the documents.",
+        "note": "Office phrase."
+      },
+      {
+        "cz": "Kde mám podepsat?",
+        "en": "Where should I sign?",
+        "note": "Very useful."
+      }
+    ]
+  },
+  {
+    "id": "residency-listening-1",
+    "track": "residency",
+    "title": "A2 listening seeds",
+    "emoji": "🎧",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Recognize official instructions.",
+    "grammar": "First learn the common instruction chunks.",
+    "scene": "You hear an instruction at an office.",
+    "phrases": [
+      {
+        "cz": "Počkejte tady.",
+        "en": "Wait here.",
+        "note": "Instruction."
+      },
+      {
+        "cz": "Vyplňte formulář.",
+        "en": "Fill in the form.",
+        "note": "Official instruction."
+      },
+      {
+        "cz": "Podepište se tady.",
+        "en": "Sign here.",
+        "note": "Official instruction."
+      },
+      {
+        "cz": "Přijďte zítra.",
+        "en": "Come tomorrow.",
+        "note": "Formal instruction."
+      }
+    ]
+  },
+  {
+    "id": "residency-writing-2",
+    "track": "residency",
+    "title": "Short message writing",
+    "emoji": "✍️",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Write a very short formal message.",
+    "grammar": "Dobrý den + short request + děkuji is a safe structure.",
+    "scene": "You need to write a message.",
+    "phrases": [
+      {
+        "cz": "Dobrý den, mám dotaz.",
+        "en": "Hello, I have a question.",
+        "note": "Formal opener."
+      },
+      {
+        "cz": "Potřebuju změnit termín.",
+        "en": "I need to change the appointment.",
+        "note": "Formal need."
+      },
+      {
+        "cz": "Děkuji za odpověď.",
+        "en": "Thank you for the reply.",
+        "note": "Formal close."
+      },
+      {
+        "cz": "S pozdravem, Matt.",
+        "en": "Regards, Matt.",
+        "note": "Email closing."
+      }
+    ]
+  },
+  {
+    "id": "residency-a2-speaking-1",
+    "track": "residency",
+    "title": "A2 speaking prompt",
+    "emoji": "🗣️",
+    "minutes": 10,
+    "level": "A1 seed",
+    "goal": "Answer simple spoken prompts about yourself.",
+    "grammar": "Use memorized sentence frames first.",
+    "scene": "You answer basic exam-style questions.",
+    "phrases": [
+      {
+        "cz": "Bydlím v Praze s rodinou.",
+        "en": "I live in Prague with my family.",
+        "note": "Personal answer."
+      },
+      {
+        "cz": "Mám jednu dceru.",
+        "en": "I have one daughter.",
+        "note": "Personal answer."
+      },
+      {
+        "cz": "Pracuju z domova.",
+        "en": "I work from home.",
+        "note": "Personal answer."
+      },
+      {
+        "cz": "Ve volném čase jezdím na skateboardu.",
+        "en": "In my free time I skateboard.",
+        "note": "Personal answer."
+      }
+    ]
+  },
+  {
+    "id": "sound-vowels-2",
+    "track": "sound",
+    "title": "Long vowels matter",
+    "emoji": "ā",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Hear and produce vowel length.",
+    "grammar": "Long vowels can change meaning, so train them early.",
+    "scene": "You practice Czech rhythm.",
+    "phrases": [
+      {
+        "cz": "má",
+        "en": "has",
+        "note": "Long á."
+      },
+      {
+        "cz": "ma",
+        "en": "ma / informal sound",
+        "note": "Short a; contrast only."
+      },
+      {
+        "cz": "pán",
+        "en": "gentleman",
+        "note": "Long á."
+      },
+      {
+        "cz": "pan",
+        "en": "Mr.",
+        "note": "Short a."
+      }
+    ]
+  },
+  {
+    "id": "sound-stress-2",
+    "track": "sound",
+    "title": "First-syllable stress",
+    "emoji": "🥁",
+    "minutes": 5,
+    "level": "A0",
+    "goal": "Feel Czech stress on the first syllable.",
+    "grammar": "Czech stress usually lands on the first syllable.",
+    "scene": "You shadow short Czech phrases.",
+    "phrases": [
+      {
+        "cz": "Dobrý den.",
+        "en": "Good day.",
+        "note": "Stress the first syllable."
+      },
+      {
+        "cz": "Jmenuju se Matt.",
+        "en": "My name is Matt.",
+        "note": "Keep rhythm steady."
+      },
+      {
+        "cz": "Bydlím v Praze.",
+        "en": "I live in Prague.",
+        "note": "First-syllable stress."
+      },
+      {
+        "cz": "Nerozumím.",
+        "en": "I do not understand.",
+        "note": "Practice rhythm."
+      }
+    ]
+  },
+  {
+    "id": "sound-clusters-1",
+    "track": "sound",
+    "title": "Consonant clusters",
+    "emoji": "🧱",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Practice Czech consonant clusters without panic.",
+    "grammar": "Break clusters slowly, then speed up.",
+    "scene": "You train difficult Czech mouth positions.",
+    "phrases": [
+      {
+        "cz": "strč",
+        "en": "push / put",
+        "note": "Classic cluster."
+      },
+      {
+        "cz": "čtvrtek",
+        "en": "Thursday",
+        "note": "Useful and hard."
+      },
+      {
+        "cz": "zmrzlina",
+        "en": "ice cream",
+        "note": "Common cluster."
+      },
+      {
+        "cz": "prst",
+        "en": "finger",
+        "note": "Cluster practice."
+      }
+    ]
+  },
+  {
+    "id": "sound-rhythm-1",
+    "track": "sound",
+    "title": "Shadowing mini-dialogues",
+    "emoji": "🎙️",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Repeat short dialogues for flow.",
+    "grammar": "Shadowing builds pronunciation and listening at the same time.",
+    "scene": "You repeat after natural Czech.",
+    "phrases": [
+      {
+        "cz": "Dobrý den, co si dáte?",
+        "en": "Hello, what will you have?",
+        "note": "Café rhythm."
+      },
+      {
+        "cz": "Dám si kafe, prosím.",
+        "en": "I will have a coffee, please.",
+        "note": "Ordering rhythm."
+      },
+      {
+        "cz": "Ještě něco?",
+        "en": "Anything else?",
+        "note": "Common question."
+      },
+      {
+        "cz": "Ne, děkuju.",
+        "en": "No, thank you.",
+        "note": "Natural close."
+      }
+    ]
+  },
+  {
+    "id": "skate-weather-1",
+    "track": "skate",
+    "title": "Skatepark weather talk",
+    "emoji": "🌤️",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Make simple comments about weather at the park.",
+    "grammar": "Je + adjective works for weather and conditions.",
+    "scene": "You are waiting between skate attempts.",
+    "phrases": [
+      {
+        "cz": "Dnes je hezky.",
+        "en": "Today is nice.",
+        "note": "Simple small talk."
+      },
+      {
+        "cz": "Je mokro.",
+        "en": "It is wet.",
+        "note": "Skate-relevant."
+      },
+      {
+        "cz": "Nedá se jezdit.",
+        "en": "You cannot skate/ride.",
+        "note": "Useful when ground is wet."
+      },
+      {
+        "cz": "Přijdu později.",
+        "en": "I will come later.",
+        "note": "Planning phrase."
+      }
+    ]
+  },
+  {
+    "id": "sound-ch-2",
+    "track": "sound",
+    "title": "CH vs H",
+    "emoji": "🗣️",
+    "minutes": 5,
+    "level": "A1 seed",
+    "goal": "Hear the Czech ch sound and contrast it with h.",
+    "grammar": "Czech ch is a single sound, like in Scottish loch.",
+    "scene": "You practice difficult Czech sounds.",
+    "phrases": [
+      {
+        "cz": "chléb",
+        "en": "bread",
+        "note": "ch sound."
+      },
+      {
+        "cz": "hodně",
+        "en": "a lot",
+        "note": "h sound."
+      },
+      {
+        "cz": "Praha",
+        "en": "Prague",
+        "note": "h sound in the middle."
+      },
+      {
+        "cz": "trochu",
+        "en": "a little",
+        "note": "ch sound in a useful word."
+      }
+    ]
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "cafe",
+    "title": "Café order",
+    "emoji": "☕",
+    "goal": "Order politely and close the interaction.",
+    "steps": [
+      {
+        "ai": "Dobrý den, co si dáte?",
+        "options": [
+          "Dám si kafe, prosím.",
+          "Jsem Matt.",
+          "Kde jsou boty?"
+        ],
+        "correct": 0,
+        "coach": "Use “Dám si…” when ordering."
+      },
+      {
+        "ai": "Ještě něco?",
+        "options": [
+          "To je všechno.",
+          "Odkud jsi?",
+          "Příští stanice."
+        ],
+        "correct": 0,
+        "coach": "“To je všechno” ends an order."
+      },
+      {
+        "ai": "Kartou nebo hotově?",
+        "options": [
+          "Kartou, prosím.",
+          "Pozor.",
+          "Jezdíš tady často?"
+        ],
+        "correct": 0,
+        "coach": "Kartou = by card."
+      }
+    ]
+  },
+  {
+    "id": "skate",
+    "title": "Skatepark intro",
+    "emoji": "🛹",
+    "goal": "Start a casual conversation.",
+    "steps": [
+      {
+        "ai": "Ahoj, odkud jsi?",
+        "options": [
+          "Jsem z Anglie.",
+          "Mám termín.",
+          "Výstup."
+        ],
+        "correct": 0,
+        "coach": "Casual intro. You can also say “Bydlím v Praze.”"
+      },
+      {
+        "ai": "Jezdíš tady často?",
+        "options": [
+          "Občas.",
+          "Děkuju.",
+          "Datum narození."
+        ],
+        "correct": 0,
+        "coach": "Občas = sometimes."
+      },
+      {
+        "ai": "Dobrý trik!",
+        "options": [
+          "Díky!",
+          "Pomalu, prosím.",
+          "Jeden rohlík."
+        ],
+        "correct": 0,
+        "coach": "Díky is casual thanks."
+      }
+    ]
+  },
+  {
+    "id": "office",
+    "title": "Office basics",
+    "emoji": "📝",
+    "goal": "Answer basic formal questions.",
+    "steps": [
+      {
+        "ai": "Jak se jmenujete?",
+        "options": [
+          "Jmenuju se Matt.",
+          "Ahoj.",
+          "Dám si kafe."
+        ],
+        "correct": 0,
+        "coach": "Formal question, neutral answer."
+      },
+      {
+        "ai": "Kde bydlíte?",
+        "options": [
+          "Bydlím v Praze.",
+          "To je kočka.",
+          "Ještě jednou."
+        ],
+        "correct": 0,
+        "coach": "This is one of your core residency answers."
+      },
+      {
+        "ai": "Máte podpis?",
+        "options": [
+          "Ano.",
+          "Jezdíš tady často?",
+          "Pojď sem."
+        ],
+        "correct": 0,
+        "coach": "Ano = yes."
+      }
+    ]
+  },
+  {
+    "id": "parent",
+    "title": "Parent small talk",
+    "emoji": "👨‍👩‍👧",
+    "goal": "Survive a playground parent chat.",
+    "steps": [
+      {
+        "ai": "Dobrý den, jak se jmenuje vaše dcera?",
+        "options": [
+          "Moje dcera se jmenuje…",
+          "Účet, prosím.",
+          "To bylo dobrý."
+        ],
+        "correct": 0,
+        "coach": "Use this pattern for your daughter."
+      },
+      {
+        "ai": "Kolik jí je?",
+        "options": [
+          "Jsou jí dva roky.",
+          "Dám si vodu.",
+          "Mám lítačku."
+        ],
+        "correct": 0,
+        "coach": "A useful age answer; edit the number later."
+      },
+      {
+        "ai": "Chodíte sem často?",
+        "options": [
+          "Ano, jsme tady často.",
+          "Příjmení.",
+          "Je čas spát."
+        ],
+        "correct": 0,
+        "coach": "A simple parent answer."
+      }
+    ]
+  },
+  {
+    "id": "shop",
+    "title": "Small shop",
+    "emoji": "🥐",
+    "goal": "Buy a roll and pay by card.",
+    "steps": [
+      {
+        "ai": "Dobrý den, co si přejete?",
+        "options": [
+          "Jeden rohlík, prosím.",
+          "Mám dceru.",
+          "Jsem z Anglie."
+        ],
+        "correct": 0,
+        "coach": "Use the item + prosím."
+      },
+      {
+        "ai": "Ještě něco?",
+        "options": [
+          "To je všechno.",
+          "Kde je pejsek?",
+          "Jezdím dlouho."
+        ],
+        "correct": 0,
+        "coach": "End the order with “To je všechno”."
+      },
+      {
+        "ai": "Kartou nebo hotově?",
+        "options": [
+          "Kartou, prosím.",
+          "Dobrou noc.",
+          "Můžu jít s vámi?"
+        ],
+        "correct": 0,
+        "coach": "Kartou = by card."
+      }
+    ]
+  },
+  {
+    "id": "metro",
+    "title": "Metro help",
+    "emoji": "🚇",
+    "goal": "Ask about a stop and understand a transfer.",
+    "steps": [
+      {
+        "ai": "Kam jedete?",
+        "options": [
+          "Jedu na Anděl.",
+          "Dám si kafe.",
+          "Mám teplotu."
+        ],
+        "correct": 0,
+        "coach": "Jedu na… = I am going to…"
+      },
+      {
+        "ai": "Musíte přestoupit.",
+        "options": [
+          "Kde je přestup?",
+          "Dobrou chuť.",
+          "To je kočka."
+        ],
+        "correct": 0,
+        "coach": "Ask where the transfer is."
+      },
+      {
+        "ai": "Příští stanice je Můstek.",
+        "options": [
+          "Děkuju.",
+          "Jsi smutná?",
+          "Účet, prosím."
+        ],
+        "correct": 0,
+        "coach": "A simple thank you closes it."
+      }
+    ]
+  },
+  {
+    "id": "doctor",
+    "title": "Doctor visit",
+    "emoji": "🩺",
+    "goal": "Explain a basic health problem.",
+    "steps": [
+      {
+        "ai": "Co vás bolí?",
+        "options": [
+          "Bolí mě hlava.",
+          "Jedu na Anděl.",
+          "Hezký!"
+        ],
+        "correct": 0,
+        "coach": "Bolí mě… = my … hurts."
+      },
+      {
+        "ai": "Máte teplotu?",
+        "options": [
+          "Ano, mám teplotu.",
+          "Dám si pivo.",
+          "Půjdeš zítra jezdit?"
+        ],
+        "correct": 0,
+        "coach": "Mám teplotu = I have a fever."
+      },
+      {
+        "ai": "Potřebujete doktora?",
+        "options": [
+          "Ano, potřebuju doktora.",
+          "To je všechno.",
+          "Přestup."
+        ],
+        "correct": 0,
+        "coach": "Potřebuju = I need."
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "School message",
+    "emoji": "🏫",
+    "goal": "Handle a simple daycare/school exchange.",
+    "steps": [
+      {
+        "ai": "Zítra je výlet.",
+        "options": [
+          "Dobře, děkuju.",
+          "Účet, prosím.",
+          "Je to daleko?"
+        ],
+        "correct": 0,
+        "coach": "Acknowledge the message."
+      },
+      {
+        "ai": "Přineste oblečení.",
+        "options": [
+          "Ano, přinesu oblečení.",
+          "Dám si tohle.",
+          "Jsem začátečník."
+        ],
+        "correct": 0,
+        "coach": "Přinesu = I will bring."
+      },
+      {
+        "ai": "Prosíme o podpis.",
+        "options": [
+          "Kde mám podepsat?",
+          "Dobrou noc.",
+          "Máš dobrý styl."
+        ],
+        "correct": 0,
+        "coach": "Ask where to sign."
+      }
+    ]
+  },
+  {
+    "id": "a2",
+    "title": "A2 personal interview",
+    "emoji": "🗣️",
+    "goal": "Answer beginner residency questions.",
+    "steps": [
+      {
+        "ai": "Kde bydlíte?",
+        "options": [
+          "Bydlím v Praze s rodinou.",
+          "Příští stanice.",
+          "Zavřeno."
+        ],
+        "correct": 0,
+        "coach": "Use a full personal answer."
+      },
+      {
+        "ai": "Co děláte?",
+        "options": [
+          "Pracuju z domova.",
+          "Mám jízdenku.",
+          "Počkej."
+        ],
+        "correct": 0,
+        "coach": "Work-from-home answer."
+      },
+      {
+        "ai": "Co děláte ve volném čase?",
+        "options": [
+          "Jezdím na skateboardu.",
+          "Má teplotu.",
+          "Dám si vodu."
+        ],
+        "correct": 0,
+        "coach": "Hobby answer."
+      }
+    ]
+  }
+]

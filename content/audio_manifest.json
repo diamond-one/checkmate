@@ -1,0 +1,2750 @@
+[
+  {
+    "id": "cs_24e552bd073f",
+    "text": "Jsem Matt.",
+    "translation": "I am Matt.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsem%20Matt.",
+    "lesson_refs": [
+      "intro-1"
+    ]
+  },
+  {
+    "id": "cs_7e16d896c038",
+    "text": "Jmenuju se Matt.",
+    "translation": "My name is Matt.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jmenuju%20se%20Matt.",
+    "lesson_refs": [
+      "intro-1",
+      "residency-1",
+      "sound-stress-2"
+    ]
+  },
+  {
+    "id": "cs_e5d9ddf51685",
+    "text": "Bydlím v Praze.",
+    "translation": "I live in Prague.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Bydl%C3%ADm%20v%20Praze.",
+    "lesson_refs": [
+      "intro-1",
+      "residency-1",
+      "grammar-place-2",
+      "sound-stress-2"
+    ]
+  },
+  {
+    "id": "cs_d9e981d87be3",
+    "text": "Mám dceru.",
+    "translation": "I have a daughter.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1m%20dceru.",
+    "lesson_refs": [
+      "intro-1"
+    ]
+  },
+  {
+    "id": "cs_cad8e798e0d4",
+    "text": "Nerozumím.",
+    "translation": "I do not understand.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Nerozum%C3%ADm.",
+    "lesson_refs": [
+      "survival-1",
+      "sound-stress-2"
+    ]
+  },
+  {
+    "id": "cs_5cf052091d9e",
+    "text": "Pomalu, prosím.",
+    "translation": "Slowly, please.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pomalu%2C%20pros%C3%ADm.",
+    "lesson_refs": [
+      "survival-1"
+    ]
+  },
+  {
+    "id": "cs_9e9c7da93fa5",
+    "text": "Můžete to zopakovat?",
+    "translation": "Can you repeat that?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C5%AF%C5%BEete%20to%20zopakovat%3F",
+    "lesson_refs": [
+      "survival-1"
+    ]
+  },
+  {
+    "id": "cs_6da05bf06346",
+    "text": "Jak se řekne ___ česky?",
+    "translation": "How do you say ___ in Czech?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jak%20se%20%C5%99ekne%20___%20%C4%8Desky%3F",
+    "lesson_refs": [
+      "survival-1"
+    ]
+  },
+  {
+    "id": "cs_6c3f8d17dac2",
+    "text": "jedna",
+    "translation": "one",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=jedna",
+    "lesson_refs": [
+      "numbers-1"
+    ]
+  },
+  {
+    "id": "cs_2e4bd414d7fa",
+    "text": "dva",
+    "translation": "two",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=dva",
+    "lesson_refs": [
+      "numbers-1"
+    ]
+  },
+  {
+    "id": "cs_3687e1ed0022",
+    "text": "pět",
+    "translation": "five",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=p%C4%9Bt",
+    "lesson_refs": [
+      "numbers-1"
+    ]
+  },
+  {
+    "id": "cs_226c3118be00",
+    "text": "deset",
+    "translation": "ten",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=deset",
+    "lesson_refs": [
+      "numbers-1"
+    ]
+  },
+  {
+    "id": "cs_9e8652fa016a",
+    "text": "Kolik to stojí?",
+    "translation": "How much does it cost?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kolik%20to%20stoj%C3%AD%3F",
+    "lesson_refs": [
+      "numbers-1"
+    ]
+  },
+  {
+    "id": "cs_bc65cb0eb61f",
+    "text": "Ahoj.",
+    "translation": "Hi.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Ahoj.",
+    "lesson_refs": [
+      "formal-1",
+      "skate-1",
+      "culture-1"
+    ]
+  },
+  {
+    "id": "cs_779b5d3fcf9f",
+    "text": "Dobrý den.",
+    "translation": "Good day / hello.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobr%C3%BD%20den.",
+    "lesson_refs": [
+      "formal-1",
+      "culture-1",
+      "sound-stress-2"
+    ]
+  },
+  {
+    "id": "cs_591edd5a1be8",
+    "text": "Jak se máš?",
+    "translation": "How are you?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jak%20se%20m%C3%A1%C5%A1%3F",
+    "lesson_refs": [
+      "formal-1"
+    ]
+  },
+  {
+    "id": "cs_90ad3f897c8c",
+    "text": "Jak se máte?",
+    "translation": "How are you?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jak%20se%20m%C3%A1te%3F",
+    "lesson_refs": [
+      "formal-1",
+      "daily-questions-1"
+    ]
+  },
+  {
+    "id": "cs_d88eef0e44c0",
+    "text": "Co si dáte?",
+    "translation": "What will you have?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Co%20si%20d%C3%A1te%3F",
+    "lesson_refs": [
+      "cafe-1"
+    ]
+  },
+  {
+    "id": "cs_fb7768d62129",
+    "text": "Dám si kafe, prosím.",
+    "translation": "I’ll have a coffee, please.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C3%A1m%20si%20kafe%2C%20pros%C3%ADm.",
+    "lesson_refs": [
+      "cafe-1",
+      "sound-rhythm-1"
+    ]
+  },
+  {
+    "id": "cs_793cc2585fac",
+    "text": "Ještě vodu, prosím.",
+    "translation": "Also water, please.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%C5%A1t%C4%9B%20vodu%2C%20pros%C3%ADm.",
+    "lesson_refs": [
+      "cafe-1"
+    ]
+  },
+  {
+    "id": "cs_fb27b337849b",
+    "text": "Děkuju.",
+    "translation": "Thank you.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C4%9Bkuju.",
+    "lesson_refs": [
+      "cafe-1"
+    ]
+  },
+  {
+    "id": "cs_7aa96e8d8dd7",
+    "text": "Jeden rohlík, prosím.",
+    "translation": "One bread roll, please.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jeden%20rohl%C3%ADk%2C%20pros%C3%ADm.",
+    "lesson_refs": [
+      "shop-1"
+    ]
+  },
+  {
+    "id": "cs_5ae0065997d9",
+    "text": "To je všechno.",
+    "translation": "That is everything.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20je%20v%C5%A1echno.",
+    "lesson_refs": [
+      "shop-1"
+    ]
+  },
+  {
+    "id": "cs_c5daa96f6622",
+    "text": "Kartou, prosím.",
+    "translation": "By card, please.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kartou%2C%20pros%C3%ADm.",
+    "lesson_refs": [
+      "shop-1"
+    ]
+  },
+  {
+    "id": "cs_7b2f5168869c",
+    "text": "Účtenku?",
+    "translation": "Receipt?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C3%9A%C4%8Dtenku%3F",
+    "lesson_refs": [
+      "shop-1"
+    ]
+  },
+  {
+    "id": "cs_2d1bc50c80f2",
+    "text": "Příští stanice.",
+    "translation": "Next station.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=P%C5%99%C3%AD%C5%A1t%C3%AD%20stanice.",
+    "lesson_refs": [
+      "metro-1"
+    ]
+  },
+  {
+    "id": "cs_7c0f7f218b7e",
+    "text": "Výstup.",
+    "translation": "Exit.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=V%C3%BDstup.",
+    "lesson_refs": [
+      "metro-1"
+    ]
+  },
+  {
+    "id": "cs_fd90f50c72ed",
+    "text": "Přestup.",
+    "translation": "Transfer.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=P%C5%99estup.",
+    "lesson_refs": [
+      "metro-1"
+    ]
+  },
+  {
+    "id": "cs_5ed1095d00d6",
+    "text": "Jedu na Anděl.",
+    "translation": "I am going to Anděl.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jedu%20na%20And%C4%9Bl.",
+    "lesson_refs": [
+      "metro-1"
+    ]
+  },
+  {
+    "id": "cs_0559e52cfeef",
+    "text": "Kde je toaleta?",
+    "translation": "Where is the toilet?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20je%20toaleta%3F",
+    "lesson_refs": [
+      "directions-1"
+    ]
+  },
+  {
+    "id": "cs_3c9b5f9f2a32",
+    "text": "Kde je metro?",
+    "translation": "Where is the metro?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20je%20metro%3F",
+    "lesson_refs": [
+      "directions-1"
+    ]
+  },
+  {
+    "id": "cs_2f361d4b9b99",
+    "text": "Tady.",
+    "translation": "Here.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Tady.",
+    "lesson_refs": [
+      "directions-1"
+    ]
+  },
+  {
+    "id": "cs_83cfedd794dd",
+    "text": "Tam.",
+    "translation": "There.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Tam.",
+    "lesson_refs": [
+      "directions-1"
+    ]
+  },
+  {
+    "id": "cs_216ab31e7f2b",
+    "text": "Dám si vodu.",
+    "translation": "I’ll have water.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C3%A1m%20si%20vodu.",
+    "lesson_refs": [
+      "food-1",
+      "grammar-verbs-1"
+    ]
+  },
+  {
+    "id": "cs_317cdce341e6",
+    "text": "Dám si pivo.",
+    "translation": "I’ll have beer.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C3%A1m%20si%20pivo.",
+    "lesson_refs": [
+      "food-1"
+    ]
+  },
+  {
+    "id": "cs_fa71438f12ba",
+    "text": "Máte menu?",
+    "translation": "Do you have a menu?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1te%20menu%3F",
+    "lesson_refs": [
+      "food-1"
+    ]
+  },
+  {
+    "id": "cs_b89e768a3685",
+    "text": "Dobrou chuť.",
+    "translation": "Enjoy your meal.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobrou%20chu%C5%A5.",
+    "lesson_refs": [
+      "food-1"
+    ]
+  },
+  {
+    "id": "cs_ec5a8d4891e4",
+    "text": "Pojď sem.",
+    "translation": "Come here.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Poj%C4%8F%20sem.",
+    "lesson_refs": [
+      "dad-home-1"
+    ]
+  },
+  {
+    "id": "cs_5342ca42a68a",
+    "text": "Pozor.",
+    "translation": "Careful.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pozor.",
+    "lesson_refs": [
+      "dad-home-1"
+    ]
+  },
+  {
+    "id": "cs_154255fb2022",
+    "text": "Ještě jednou.",
+    "translation": "One more time / again.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%C5%A1t%C4%9B%20jednou.",
+    "lesson_refs": [
+      "dad-home-1"
+    ]
+  },
+  {
+    "id": "cs_6470113476c6",
+    "text": "Výborně!",
+    "translation": "Excellent!",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=V%C3%BDborn%C4%9B!",
+    "lesson_refs": [
+      "dad-home-1"
+    ]
+  },
+  {
+    "id": "cs_f4ff38e41f71",
+    "text": "Kde jsou boty?",
+    "translation": "Where are the shoes?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20jsou%20boty%3F",
+    "lesson_refs": [
+      "dad-routine-1"
+    ]
+  },
+  {
+    "id": "cs_510da95c6658",
+    "text": "Obuj si boty.",
+    "translation": "Put your shoes on.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Obuj%20si%20boty.",
+    "lesson_refs": [
+      "dad-routine-1"
+    ]
+  },
+  {
+    "id": "cs_8eb97f93ec71",
+    "text": "Jdeme.",
+    "translation": "Let’s go.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jdeme.",
+    "lesson_refs": [
+      "dad-routine-1"
+    ]
+  },
+  {
+    "id": "cs_80aa7e121243",
+    "text": "Hotovo.",
+    "translation": "Done.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Hotovo.",
+    "lesson_refs": [
+      "dad-routine-1"
+    ]
+  },
+  {
+    "id": "cs_bb5df106d2e1",
+    "text": "Kde je pejsek?",
+    "translation": "Where is the dog?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20je%20pejsek%3F",
+    "lesson_refs": [
+      "book-1"
+    ]
+  },
+  {
+    "id": "cs_853931c2a8e4",
+    "text": "Tady je.",
+    "translation": "Here it is.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Tady%20je.",
+    "lesson_refs": [
+      "book-1"
+    ]
+  },
+  {
+    "id": "cs_e6f72dab58b3",
+    "text": "To je kočka.",
+    "translation": "That is a cat.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20je%20ko%C4%8Dka.",
+    "lesson_refs": [
+      "book-1"
+    ]
+  },
+  {
+    "id": "cs_e5b8a3b1d8e6",
+    "text": "To je auto.",
+    "translation": "That is a car.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20je%20auto.",
+    "lesson_refs": [
+      "book-1"
+    ]
+  },
+  {
+    "id": "cs_18c4202dddb6",
+    "text": "Opatrně.",
+    "translation": "Carefully.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Opatrn%C4%9B.",
+    "lesson_refs": [
+      "playground-1"
+    ]
+  },
+  {
+    "id": "cs_c017ca7e3445",
+    "text": "Počkej.",
+    "translation": "Wait.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Po%C4%8Dkej.",
+    "lesson_refs": [
+      "playground-1"
+    ]
+  },
+  {
+    "id": "cs_cb0e4a81d826",
+    "text": "Chceš vodu?",
+    "translation": "Do you want water?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Chce%C5%A1%20vodu%3F",
+    "lesson_refs": [
+      "playground-1"
+    ]
+  },
+  {
+    "id": "cs_b88d1a125331",
+    "text": "Jsi v pořádku?",
+    "translation": "Are you okay?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsi%20v%20po%C5%99%C3%A1dku%3F",
+    "lesson_refs": [
+      "playground-1"
+    ]
+  },
+  {
+    "id": "cs_bbffce00295f",
+    "text": "Bolí mě hlava.",
+    "translation": "My head hurts.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Bol%C3%AD%20m%C4%9B%20hlava.",
+    "lesson_refs": [
+      "doctor-1"
+    ]
+  },
+  {
+    "id": "cs_bb899f0be3a1",
+    "text": "Má teplotu.",
+    "translation": "She/he has a temperature.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1%20teplotu.",
+    "lesson_refs": [
+      "doctor-1"
+    ]
+  },
+  {
+    "id": "cs_4a69ee803aed",
+    "text": "Potřebuju doktora.",
+    "translation": "I need a doctor.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pot%C5%99ebuju%20doktora.",
+    "lesson_refs": [
+      "doctor-1"
+    ]
+  },
+  {
+    "id": "cs_c332e3e329b3",
+    "text": "Jsi nemocná?",
+    "translation": "Are you sick?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsi%20nemocn%C3%A1%3F",
+    "lesson_refs": [
+      "doctor-1"
+    ]
+  },
+  {
+    "id": "cs_6c23686d3863",
+    "text": "Jezdíš tady často?",
+    "translation": "Do you skate here often?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jezd%C3%AD%C5%A1%20tady%20%C4%8Dasto%3F",
+    "lesson_refs": [
+      "skate-1"
+    ]
+  },
+  {
+    "id": "cs_5cc2cc8d43aa",
+    "text": "Odkud jsi?",
+    "translation": "Where are you from?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Odkud%20jsi%3F",
+    "lesson_refs": [
+      "skate-1"
+    ]
+  },
+  {
+    "id": "cs_40157cd0053b",
+    "text": "Máš dobrý styl.",
+    "translation": "You have good style.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1%C5%A1%20dobr%C3%BD%20styl.",
+    "lesson_refs": [
+      "skate-1"
+    ]
+  },
+  {
+    "id": "cs_99fb8fc8e940",
+    "text": "Umím ollie.",
+    "translation": "I can do an ollie.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Um%C3%ADm%20ollie.",
+    "lesson_refs": [
+      "skate-talk-1"
+    ]
+  },
+  {
+    "id": "cs_396f9eb1ce19",
+    "text": "Neumím kickflip.",
+    "translation": "I can’t do a kickflip.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Neum%C3%ADm%20kickflip.",
+    "lesson_refs": [
+      "skate-talk-1"
+    ]
+  },
+  {
+    "id": "cs_a31f5f54cb8e",
+    "text": "To bylo dobrý.",
+    "translation": "That was good.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20bylo%20dobr%C3%BD.",
+    "lesson_refs": [
+      "skate-talk-1"
+    ]
+  },
+  {
+    "id": "cs_7bacded5272a",
+    "text": "Zkusím to znovu.",
+    "translation": "I’ll try it again.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Zkus%C3%ADm%20to%20znovu.",
+    "lesson_refs": [
+      "skate-talk-1"
+    ]
+  },
+  {
+    "id": "cs_79b525da51bf",
+    "text": "Jak se jmenujete?",
+    "translation": "What is your name?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jak%20se%20jmenujete%3F",
+    "lesson_refs": [
+      "residency-1"
+    ]
+  },
+  {
+    "id": "cs_7a0baebe5a87",
+    "text": "Kde bydlíte?",
+    "translation": "Where do you live?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20bydl%C3%ADte%3F",
+    "lesson_refs": [
+      "residency-1",
+      "daily-questions-1"
+    ]
+  },
+  {
+    "id": "cs_689905226213",
+    "text": "jméno",
+    "translation": "first name / name",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=jm%C3%A9no",
+    "lesson_refs": [
+      "residency-2"
+    ]
+  },
+  {
+    "id": "cs_1883e2719963",
+    "text": "příjmení",
+    "translation": "surname",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=p%C5%99%C3%ADjmen%C3%AD",
+    "lesson_refs": [
+      "residency-2"
+    ]
+  },
+  {
+    "id": "cs_a293a866ab6f",
+    "text": "adresa",
+    "translation": "address",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=adresa",
+    "lesson_refs": [
+      "residency-2"
+    ]
+  },
+  {
+    "id": "cs_32e77f49fc0d",
+    "text": "datum narození",
+    "translation": "date of birth",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=datum%20narozen%C3%AD",
+    "lesson_refs": [
+      "residency-2"
+    ]
+  },
+  {
+    "id": "cs_f23c2ac3d641",
+    "text": "podpis",
+    "translation": "signature",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=podpis",
+    "lesson_refs": [
+      "residency-2"
+    ]
+  },
+  {
+    "id": "cs_679834a70c68",
+    "text": "Mám termín.",
+    "translation": "I have an appointment.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1m%20term%C3%ADn.",
+    "lesson_refs": [
+      "residency-3",
+      "residency-office-1"
+    ]
+  },
+  {
+    "id": "cs_3e9b00d9c09d",
+    "text": "V kolik hodin?",
+    "translation": "At what time?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=V%20kolik%20hodin%3F",
+    "lesson_refs": [
+      "residency-3"
+    ]
+  },
+  {
+    "id": "cs_f1ab1f5eb631",
+    "text": "Dnes.",
+    "translation": "Today.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dnes.",
+    "lesson_refs": [
+      "residency-3"
+    ]
+  },
+  {
+    "id": "cs_ba11fe41fc74",
+    "text": "Zítra.",
+    "translation": "Tomorrow.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Z%C3%ADtra.",
+    "lesson_refs": [
+      "residency-3"
+    ]
+  },
+  {
+    "id": "cs_94abdc261605",
+    "text": "chleba",
+    "translation": "bread",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=chleba",
+    "lesson_refs": [
+      "sound-1"
+    ]
+  },
+  {
+    "id": "cs_917858db695c",
+    "text": "Praha",
+    "translation": "Prague",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Praha",
+    "lesson_refs": [
+      "sound-1",
+      "case-place-1",
+      "sound-ch-2"
+    ]
+  },
+  {
+    "id": "cs_f366e6f626e1",
+    "text": "trochu",
+    "translation": "a little",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=trochu",
+    "lesson_refs": [
+      "sound-1",
+      "sound-ch-2"
+    ]
+  },
+  {
+    "id": "cs_b9375f2c69ae",
+    "text": "Chci kafe.",
+    "translation": "I want coffee.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Chci%20kafe.",
+    "lesson_refs": [
+      "sound-1"
+    ]
+  },
+  {
+    "id": "cs_2b9cc8d86a48",
+    "text": "á",
+    "translation": "long a",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C3%A1",
+    "lesson_refs": [
+      "sound-2"
+    ]
+  },
+  {
+    "id": "cs_265a0ae38fd8",
+    "text": "í",
+    "translation": "long i",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C3%AD",
+    "lesson_refs": [
+      "sound-2"
+    ]
+  },
+  {
+    "id": "cs_5f64a58832fa",
+    "text": "ů",
+    "translation": "long u",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C5%AF",
+    "lesson_refs": [
+      "sound-2"
+    ]
+  },
+  {
+    "id": "cs_6f9e21fe0348",
+    "text": "Dám si kafe.",
+    "translation": "I’ll have coffee.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C3%A1m%20si%20kafe.",
+    "lesson_refs": [
+      "sound-2"
+    ]
+  },
+  {
+    "id": "cs_0f8a039029f7",
+    "text": "tři",
+    "translation": "three",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=t%C5%99i",
+    "lesson_refs": [
+      "sound-3"
+    ]
+  },
+  {
+    "id": "cs_fc7c88cb0874",
+    "text": "dobře",
+    "translation": "good / well / okay",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=dob%C5%99e",
+    "lesson_refs": [
+      "sound-3"
+    ]
+  },
+  {
+    "id": "cs_67ea1f2675a6",
+    "text": "řekne",
+    "translation": "says / will say",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C5%99ekne",
+    "lesson_refs": [
+      "sound-3"
+    ]
+  },
+  {
+    "id": "cs_dfa6b85f2a20",
+    "text": "Dobrý večer.",
+    "translation": "Good evening.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobr%C3%BD%20ve%C4%8Der.",
+    "lesson_refs": [
+      "sound-3"
+    ]
+  },
+  {
+    "id": "cs_d7985f61fdd3",
+    "text": "Dnes je hezky.",
+    "translation": "It is nice today.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dnes%20je%20hezky.",
+    "lesson_refs": [
+      "weather-1",
+      "skate-weather-1"
+    ]
+  },
+  {
+    "id": "cs_3bf91837e104",
+    "text": "Je zima.",
+    "translation": "It is cold.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%20zima.",
+    "lesson_refs": [
+      "weather-1",
+      "prague-weather-2"
+    ]
+  },
+  {
+    "id": "cs_2e29c2a13f62",
+    "text": "Prší.",
+    "translation": "It is raining.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pr%C5%A1%C3%AD.",
+    "lesson_refs": [
+      "weather-1",
+      "prague-weather-2"
+    ]
+  },
+  {
+    "id": "cs_47388cc80c3f",
+    "text": "Je teplo.",
+    "translation": "It is warm.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%20teplo.",
+    "lesson_refs": [
+      "weather-1",
+      "prague-weather-2"
+    ]
+  },
+  {
+    "id": "cs_7cbe5b42cea7",
+    "text": "Kolik je hodin?",
+    "translation": "What time is it?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kolik%20je%20hodin%3F",
+    "lesson_refs": [
+      "time-1"
+    ]
+  },
+  {
+    "id": "cs_e2354f1b5969",
+    "text": "Je deset.",
+    "translation": "It is ten.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%20deset.",
+    "lesson_refs": [
+      "time-1"
+    ]
+  },
+  {
+    "id": "cs_bbbca46647ff",
+    "text": "V pět hodin.",
+    "translation": "At five o’clock.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=V%20p%C4%9Bt%20hodin.",
+    "lesson_refs": [
+      "time-1"
+    ]
+  },
+  {
+    "id": "cs_28c0a25962bd",
+    "text": "Teď nemůžu.",
+    "translation": "I can’t now.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Te%C4%8F%20nem%C5%AF%C5%BEu.",
+    "lesson_refs": [
+      "time-1"
+    ]
+  },
+  {
+    "id": "cs_6da9a751e72f",
+    "text": "Mluvíte anglicky?",
+    "translation": "Do you speak English?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Mluv%C3%ADte%20anglicky%3F",
+    "lesson_refs": [
+      "parents-1"
+    ]
+  },
+  {
+    "id": "cs_260e7a2fd753",
+    "text": "Moje dcera se jmenuje…",
+    "translation": "My daughter’s name is…",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Moje%20dcera%20se%20jmenuje%E2%80%A6",
+    "lesson_refs": [
+      "parents-1"
+    ]
+  },
+  {
+    "id": "cs_e777d6215f6a",
+    "text": "Kolik jí je?",
+    "translation": "How old is she?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kolik%20j%C3%AD%20je%3F",
+    "lesson_refs": [
+      "parents-1"
+    ]
+  },
+  {
+    "id": "cs_3cd426f80f26",
+    "text": "Jsme tady často.",
+    "translation": "We are here often.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsme%20tady%20%C4%8Dasto.",
+    "lesson_refs": [
+      "parents-1",
+      "dad-playdate-1"
+    ]
+  },
+  {
+    "id": "cs_14b1610ea559",
+    "text": "školka",
+    "translation": "kindergarten / preschool",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C5%A1kolka",
+    "lesson_refs": [
+      "school-1"
+    ]
+  },
+  {
+    "id": "cs_86bf0a18f312",
+    "text": "škola",
+    "translation": "school",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C5%A1kola",
+    "lesson_refs": [
+      "school-1"
+    ]
+  },
+  {
+    "id": "cs_c30c865682eb",
+    "text": "učitelka",
+    "translation": "female teacher",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=u%C4%8Ditelka",
+    "lesson_refs": [
+      "school-1"
+    ]
+  },
+  {
+    "id": "cs_af580a46ee2e",
+    "text": "domácí úkol",
+    "translation": "homework",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=dom%C3%A1c%C3%AD%20%C3%BAkol",
+    "lesson_refs": [
+      "school-1"
+    ]
+  },
+  {
+    "id": "cs_fbf30add5972",
+    "text": "Dobrou noc.",
+    "translation": "Good night.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobrou%20noc.",
+    "lesson_refs": [
+      "book-2",
+      "dad-bedtime-1"
+    ]
+  },
+  {
+    "id": "cs_725a4316ca37",
+    "text": "Jdeme spát.",
+    "translation": "Let’s go to sleep.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jdeme%20sp%C3%A1t.",
+    "lesson_refs": [
+      "book-2"
+    ]
+  },
+  {
+    "id": "cs_5cd39628e7ad",
+    "text": "Je čas spát.",
+    "translation": "It is time to sleep.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%20%C4%8Das%20sp%C3%A1t.",
+    "lesson_refs": [
+      "book-2",
+      "dad-bedtime-1"
+    ]
+  },
+  {
+    "id": "cs_8c7fdc870548",
+    "text": "Přečteme knížku.",
+    "translation": "We will read a book.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=P%C5%99e%C4%8Dteme%20kn%C3%AD%C5%BEku.",
+    "lesson_refs": [
+      "book-2",
+      "dad-bedtime-1"
+    ]
+  },
+  {
+    "id": "cs_7eb930aa3313",
+    "text": "jízdenka",
+    "translation": "ticket",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=j%C3%ADzdenka",
+    "lesson_refs": [
+      "tram-2"
+    ]
+  },
+  {
+    "id": "cs_16da2937d3c5",
+    "text": "Kde koupím jízdenku?",
+    "translation": "Where can I buy a ticket?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20koup%C3%ADm%20j%C3%ADzdenku%3F",
+    "lesson_refs": [
+      "tram-2",
+      "prague-ticket-1"
+    ]
+  },
+  {
+    "id": "cs_c9348d3db7d1",
+    "text": "Platí třicet minut.",
+    "translation": "It is valid for thirty minutes.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Plat%C3%AD%20t%C5%99icet%20minut.",
+    "lesson_refs": [
+      "tram-2"
+    ]
+  },
+  {
+    "id": "cs_1006e780f7af",
+    "text": "Mám lítačku.",
+    "translation": "I have a Lítačka pass.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1m%20l%C3%ADta%C4%8Dku.",
+    "lesson_refs": [
+      "tram-2",
+      "prague-ticket-1"
+    ]
+  },
+  {
+    "id": "cs_ea10720f7e5f",
+    "text": "Účet, prosím.",
+    "translation": "The bill, please.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C3%9A%C4%8Det%2C%20pros%C3%ADm.",
+    "lesson_refs": [
+      "restaurant-2",
+      "prague-restaurant-1"
+    ]
+  },
+  {
+    "id": "cs_f402b7508f56",
+    "text": "Chci zaplatit.",
+    "translation": "I want to pay.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Chci%20zaplatit.",
+    "lesson_refs": [
+      "restaurant-2"
+    ]
+  },
+  {
+    "id": "cs_8d1ff436eeb9",
+    "text": "Dáte si něco k pití?",
+    "translation": "Will you have something to drink?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C3%A1te%20si%20n%C4%9Bco%20k%20pit%C3%AD%3F",
+    "lesson_refs": [
+      "restaurant-2"
+    ]
+  },
+  {
+    "id": "cs_814d02278a54",
+    "text": "Máte něco pro děti?",
+    "translation": "Do you have something for children?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1te%20n%C4%9Bco%20pro%20d%C4%9Bti%3F",
+    "lesson_refs": [
+      "restaurant-2",
+      "prague-pharmacy-1"
+    ]
+  },
+  {
+    "id": "cs_9a740cd5af37",
+    "text": "Kdy jdeš jezdit?",
+    "translation": "When are you going skating?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kdy%20jde%C5%A1%20jezdit%3F",
+    "lesson_refs": [
+      "skate-plan-1"
+    ]
+  },
+  {
+    "id": "cs_e076b66b9b82",
+    "text": "Kde je dobrý spot?",
+    "translation": "Where is a good spot?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20je%20dobr%C3%BD%20spot%3F",
+    "lesson_refs": [
+      "skate-plan-1"
+    ]
+  },
+  {
+    "id": "cs_6452b8980fcf",
+    "text": "Můžeme jít spolu.",
+    "translation": "We can go together.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C5%AF%C5%BEeme%20j%C3%ADt%20spolu.",
+    "lesson_refs": [
+      "skate-plan-1"
+    ]
+  },
+  {
+    "id": "cs_10a07aa3b6a2",
+    "text": "Zítra nemůžu.",
+    "translation": "I can’t tomorrow.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Z%C3%ADtra%20nem%C5%AF%C5%BEu.",
+    "lesson_refs": [
+      "skate-plan-1"
+    ]
+  },
+  {
+    "id": "cs_11b966b74a4d",
+    "text": "Dobrý den,",
+    "translation": "Hello,",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobr%C3%BD%20den%2C",
+    "lesson_refs": [
+      "residency-writing-1"
+    ]
+  },
+  {
+    "id": "cs_0c1370530221",
+    "text": "Prosím o termín.",
+    "translation": "I would like an appointment.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pros%C3%ADm%20o%20term%C3%ADn.",
+    "lesson_refs": [
+      "residency-writing-1"
+    ]
+  },
+  {
+    "id": "cs_c61f3d819aa6",
+    "text": "Děkuji.",
+    "translation": "Thank you.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C4%9Bkuji.",
+    "lesson_refs": [
+      "residency-writing-1"
+    ]
+  },
+  {
+    "id": "cs_3cbee814ce8e",
+    "text": "S pozdravem",
+    "translation": "Regards",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=S%20pozdravem",
+    "lesson_refs": [
+      "residency-writing-1"
+    ]
+  },
+  {
+    "id": "cs_a7a77c0e68f9",
+    "text": "v Praze",
+    "translation": "in Prague",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=v%20Praze",
+    "lesson_refs": [
+      "case-place-1"
+    ]
+  },
+  {
+    "id": "cs_a2fdf992e0f9",
+    "text": "do Prahy",
+    "translation": "to Prague",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=do%20Prahy",
+    "lesson_refs": [
+      "case-place-1"
+    ]
+  },
+  {
+    "id": "cs_768d56898528",
+    "text": "z Prahy",
+    "translation": "from Prague",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=z%20Prahy",
+    "lesson_refs": [
+      "case-place-1"
+    ]
+  },
+  {
+    "id": "cs_9f417f3a2d8b",
+    "text": "Jsem z Anglie.",
+    "translation": "I am from England.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsem%20z%20Anglie.",
+    "lesson_refs": [
+      "intro-2"
+    ]
+  },
+  {
+    "id": "cs_e9c45b2212df",
+    "text": "Teď bydlím v Praze.",
+    "translation": "Now I live in Prague.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Te%C4%8F%20bydl%C3%ADm%20v%20Praze.",
+    "lesson_refs": [
+      "intro-2"
+    ]
+  },
+  {
+    "id": "cs_5c5e735b1fa3",
+    "text": "Moje rodina je tady.",
+    "translation": "My family is here.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Moje%20rodina%20je%20tady.",
+    "lesson_refs": [
+      "intro-2"
+    ]
+  },
+  {
+    "id": "cs_25930b603494",
+    "text": "Učím se česky.",
+    "translation": "I am learning Czech.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=U%C4%8D%C3%ADm%20se%20%C4%8Desky.",
+    "lesson_refs": [
+      "intro-2"
+    ]
+  },
+  {
+    "id": "cs_4d6dff7019ba",
+    "text": "Kdo jste?",
+    "translation": "Who are you?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kdo%20jste%3F",
+    "lesson_refs": [
+      "daily-questions-1"
+    ]
+  },
+  {
+    "id": "cs_3522b8ec9d86",
+    "text": "Co děláte?",
+    "translation": "What do you do?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Co%20d%C4%9Bl%C3%A1te%3F",
+    "lesson_refs": [
+      "daily-questions-1"
+    ]
+  },
+  {
+    "id": "cs_74f88c4e2cc2",
+    "text": "Jsem v pohodě.",
+    "translation": "I am okay.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsem%20v%20pohod%C4%9B.",
+    "lesson_refs": [
+      "daily-answers-1"
+    ]
+  },
+  {
+    "id": "cs_936f147c7504",
+    "text": "Pracuju z domova.",
+    "translation": "I work from home.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pracuju%20z%20domova.",
+    "lesson_refs": [
+      "daily-answers-1",
+      "residency-a2-speaking-1"
+    ]
+  },
+  {
+    "id": "cs_3ff7a2998b34",
+    "text": "Mluvím trochu česky.",
+    "translation": "I speak a little Czech.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Mluv%C3%ADm%20trochu%20%C4%8Desky.",
+    "lesson_refs": [
+      "daily-answers-1"
+    ]
+  },
+  {
+    "id": "cs_e5ac60d3aec3",
+    "text": "Prosím ještě jednou.",
+    "translation": "One more time, please.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pros%C3%ADm%20je%C5%A1t%C4%9B%20jednou.",
+    "lesson_refs": [
+      "daily-answers-1"
+    ]
+  },
+  {
+    "id": "cs_b01394b9e9f5",
+    "text": "Nevím.",
+    "translation": "I do not know.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Nev%C3%ADm.",
+    "lesson_refs": [
+      "daily-negatives-1"
+    ]
+  },
+  {
+    "id": "cs_956852a2d35a",
+    "text": "Nemám.",
+    "translation": "I do not have.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Nem%C3%A1m.",
+    "lesson_refs": [
+      "daily-negatives-1"
+    ]
+  },
+  {
+    "id": "cs_356555fae4f0",
+    "text": "Ještě ne.",
+    "translation": "Not yet.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%C5%A1t%C4%9B%20ne.",
+    "lesson_refs": [
+      "daily-negatives-1"
+    ]
+  },
+  {
+    "id": "cs_52c1e6cd0d79",
+    "text": "To není moje.",
+    "translation": "That is not mine.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20nen%C3%AD%20moje.",
+    "lesson_refs": [
+      "daily-negatives-1"
+    ]
+  },
+  {
+    "id": "cs_9f089c66b901",
+    "text": "jedenáct",
+    "translation": "eleven",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=jeden%C3%A1ct",
+    "lesson_refs": [
+      "numbers-2"
+    ]
+  },
+  {
+    "id": "cs_28fbe114c932",
+    "text": "dvacet",
+    "translation": "twenty",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=dvacet",
+    "lesson_refs": [
+      "numbers-2"
+    ]
+  },
+  {
+    "id": "cs_384ef9e7c78b",
+    "text": "padesát",
+    "translation": "fifty",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=pades%C3%A1t",
+    "lesson_refs": [
+      "numbers-2"
+    ]
+  },
+  {
+    "id": "cs_b5b66b6f0701",
+    "text": "sto korun",
+    "translation": "one hundred crowns",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=sto%20korun",
+    "lesson_refs": [
+      "numbers-2"
+    ]
+  },
+  {
+    "id": "cs_c9239644f36c",
+    "text": "dnes",
+    "translation": "today",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=dnes",
+    "lesson_refs": [
+      "time-2"
+    ]
+  },
+  {
+    "id": "cs_242acd77bf9f",
+    "text": "zítra",
+    "translation": "tomorrow",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=z%C3%ADtra",
+    "lesson_refs": [
+      "time-2"
+    ]
+  },
+  {
+    "id": "cs_9660163d874f",
+    "text": "včera",
+    "translation": "yesterday",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=v%C4%8Dera",
+    "lesson_refs": [
+      "time-2"
+    ]
+  },
+  {
+    "id": "cs_35e1e8696cc0",
+    "text": "Mám čas zítra.",
+    "translation": "I have time tomorrow.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1m%20%C4%8Das%20z%C3%ADtra.",
+    "lesson_refs": [
+      "time-2"
+    ]
+  },
+  {
+    "id": "cs_e11d1fb009eb",
+    "text": "Praha je krásná.",
+    "translation": "Prague is beautiful.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Praha%20je%20kr%C3%A1sn%C3%A1.",
+    "lesson_refs": [
+      "grammar-place-2"
+    ]
+  },
+  {
+    "id": "cs_b5c5ec555451",
+    "text": "Jedu do Prahy.",
+    "translation": "I am going to Prague.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jedu%20do%20Prahy.",
+    "lesson_refs": [
+      "grammar-place-2"
+    ]
+  },
+  {
+    "id": "cs_8a649f50dd6c",
+    "text": "Jsem z Prahy.",
+    "translation": "I am from Prague.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsem%20z%20Prahy.",
+    "lesson_refs": [
+      "grammar-place-2"
+    ]
+  },
+  {
+    "id": "cs_af021f2c00e4",
+    "text": "ten pes",
+    "translation": "the dog",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=ten%20pes",
+    "lesson_refs": [
+      "grammar-gender-1"
+    ]
+  },
+  {
+    "id": "cs_7b488a51ca98",
+    "text": "ta kočka",
+    "translation": "the cat",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=ta%20ko%C4%8Dka",
+    "lesson_refs": [
+      "grammar-gender-1"
+    ]
+  },
+  {
+    "id": "cs_a9431c25ae61",
+    "text": "to auto",
+    "translation": "the car",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=to%20auto",
+    "lesson_refs": [
+      "grammar-gender-1"
+    ]
+  },
+  {
+    "id": "cs_7b73462c1859",
+    "text": "To je dobré.",
+    "translation": "That is good.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20je%20dobr%C3%A9.",
+    "lesson_refs": [
+      "grammar-gender-1"
+    ]
+  },
+  {
+    "id": "cs_be32c1690cf6",
+    "text": "Chci vodu.",
+    "translation": "I want water.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Chci%20vodu.",
+    "lesson_refs": [
+      "grammar-verbs-1"
+    ]
+  },
+  {
+    "id": "cs_60814626f3b2",
+    "text": "Mám vodu.",
+    "translation": "I have water.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1m%20vodu.",
+    "lesson_refs": [
+      "grammar-verbs-1"
+    ]
+  },
+  {
+    "id": "cs_660569981316",
+    "text": "Potřebuju vodu.",
+    "translation": "I need water.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pot%C5%99ebuju%20vodu.",
+    "lesson_refs": [
+      "grammar-verbs-1"
+    ]
+  },
+  {
+    "id": "cs_99226c3ed252",
+    "text": "Potřebuju jízdenku.",
+    "translation": "I need a ticket.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pot%C5%99ebuju%20j%C3%ADzdenku.",
+    "lesson_refs": [
+      "prague-ticket-1"
+    ]
+  },
+  {
+    "id": "cs_4c39b8c43b5f",
+    "text": "Platí to tady?",
+    "translation": "Is this valid here?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Plat%C3%AD%20to%20tady%3F",
+    "lesson_refs": [
+      "prague-ticket-1"
+    ]
+  },
+  {
+    "id": "cs_52f0519f6c76",
+    "text": "Vchod",
+    "translation": "Entrance",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Vchod",
+    "lesson_refs": [
+      "prague-signs-1"
+    ]
+  },
+  {
+    "id": "cs_4943c4109ba4",
+    "text": "Východ",
+    "translation": "Exit",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=V%C3%BDchod",
+    "lesson_refs": [
+      "prague-signs-1"
+    ]
+  },
+  {
+    "id": "cs_f435177f4b7c",
+    "text": "Zavřeno",
+    "translation": "Closed",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Zav%C5%99eno",
+    "lesson_refs": [
+      "prague-signs-1"
+    ]
+  },
+  {
+    "id": "cs_5b27c62c3e3b",
+    "text": "Otevřeno",
+    "translation": "Open",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Otev%C5%99eno",
+    "lesson_refs": [
+      "prague-signs-1"
+    ]
+  },
+  {
+    "id": "cs_ea7571de34b6",
+    "text": "Máte volný stůl?",
+    "translation": "Do you have a free table?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1te%20voln%C3%BD%20st%C5%AFl%3F",
+    "lesson_refs": [
+      "prague-restaurant-1"
+    ]
+  },
+  {
+    "id": "cs_d9a6a4f4f36c",
+    "text": "Dám si tohle.",
+    "translation": "I will have this.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C3%A1m%20si%20tohle.",
+    "lesson_refs": [
+      "prague-restaurant-1"
+    ]
+  },
+  {
+    "id": "cs_7804a76a272a",
+    "text": "Bylo to výborné.",
+    "translation": "It was excellent.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Bylo%20to%20v%C3%BDborn%C3%A9.",
+    "lesson_refs": [
+      "prague-restaurant-1"
+    ]
+  },
+  {
+    "id": "cs_f0e89bbc6a9e",
+    "text": "Potřebuju něco na bolest.",
+    "translation": "I need something for pain.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pot%C5%99ebuju%20n%C4%9Bco%20na%20bolest.",
+    "lesson_refs": [
+      "prague-pharmacy-1"
+    ]
+  },
+  {
+    "id": "cs_02f56799192e",
+    "text": "Jak se to bere?",
+    "translation": "How is this taken?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jak%20se%20to%20bere%3F",
+    "lesson_refs": [
+      "prague-pharmacy-1"
+    ]
+  },
+  {
+    "id": "cs_816ee61953ff",
+    "text": "Děkuju za pomoc.",
+    "translation": "Thank you for the help.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C4%9Bkuju%20za%20pomoc.",
+    "lesson_refs": [
+      "prague-pharmacy-1"
+    ]
+  },
+  {
+    "id": "cs_dcc2f8ccfe49",
+    "text": "Moje adresa je…",
+    "translation": "My address is…",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Moje%20adresa%20je%E2%80%A6",
+    "lesson_refs": [
+      "prague-phone-1"
+    ]
+  },
+  {
+    "id": "cs_44a395ef93c4",
+    "text": "Telefonní číslo je…",
+    "translation": "The phone number is…",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Telefonn%C3%AD%20%C4%8D%C3%ADslo%20je%E2%80%A6",
+    "lesson_refs": [
+      "prague-phone-1"
+    ]
+  },
+  {
+    "id": "cs_86afe2846ecb",
+    "text": "Jsem doma.",
+    "translation": "I am at home.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsem%20doma.",
+    "lesson_refs": [
+      "prague-phone-1"
+    ]
+  },
+  {
+    "id": "cs_e2fe42503870",
+    "text": "Můžete zavolat?",
+    "translation": "Can you call?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C5%AF%C5%BEete%20zavolat%3F",
+    "lesson_refs": [
+      "prague-phone-1"
+    ]
+  },
+  {
+    "id": "cs_012b7ed566c1",
+    "text": "Sněží.",
+    "translation": "It is snowing.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Sn%C4%9B%C5%BE%C3%AD.",
+    "lesson_refs": [
+      "prague-weather-2"
+    ]
+  },
+  {
+    "id": "cs_581597236e76",
+    "text": "Na shledanou.",
+    "translation": "Goodbye.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Na%20shledanou.",
+    "lesson_refs": [
+      "culture-1"
+    ]
+  },
+  {
+    "id": "cs_87a59e71aabb",
+    "text": "Díky.",
+    "translation": "Thanks.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C3%ADky.",
+    "lesson_refs": [
+      "culture-1"
+    ]
+  },
+  {
+    "id": "cs_4f9fd8c01362",
+    "text": "Chceš jablko?",
+    "translation": "Do you want an apple?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Chce%C5%A1%20jablko%3F",
+    "lesson_refs": [
+      "dad-food-1"
+    ]
+  },
+  {
+    "id": "cs_ecdc091bf414",
+    "text": "Máš hlad?",
+    "translation": "Are you hungry?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1%C5%A1%20hlad%3F",
+    "lesson_refs": [
+      "dad-food-1"
+    ]
+  },
+  {
+    "id": "cs_c4671d22825b",
+    "text": "Máš žízeň?",
+    "translation": "Are you thirsty?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1%C5%A1%20%C5%BE%C3%ADze%C5%88%3F",
+    "lesson_refs": [
+      "dad-food-1"
+    ]
+  },
+  {
+    "id": "cs_6eeabbf28eaf",
+    "text": "Jez pomalu.",
+    "translation": "Eat slowly.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jez%20pomalu.",
+    "lesson_refs": [
+      "dad-food-1"
+    ]
+  },
+  {
+    "id": "cs_4404b781cc24",
+    "text": "Zhasneme světlo.",
+    "translation": "We will turn off the light.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Zhasneme%20sv%C4%9Btlo.",
+    "lesson_refs": [
+      "dad-bedtime-1"
+    ]
+  },
+  {
+    "id": "cs_157e8e7b55ac",
+    "text": "Jsi smutná?",
+    "translation": "Are you sad?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsi%20smutn%C3%A1%3F",
+    "lesson_refs": [
+      "dad-emotions-1"
+    ]
+  },
+  {
+    "id": "cs_8aae37b2048c",
+    "text": "Jsi unavená?",
+    "translation": "Are you tired?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsi%20unaven%C3%A1%3F",
+    "lesson_refs": [
+      "dad-emotions-1"
+    ]
+  },
+  {
+    "id": "cs_452bf89601c9",
+    "text": "Máš radost?",
+    "translation": "Are you happy?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1%C5%A1%20radost%3F",
+    "lesson_refs": [
+      "dad-emotions-1"
+    ]
+  },
+  {
+    "id": "cs_05cfeee711ac",
+    "text": "To je v pořádku.",
+    "translation": "That is okay.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20je%20v%20po%C5%99%C3%A1dku.",
+    "lesson_refs": [
+      "dad-emotions-1"
+    ]
+  },
+  {
+    "id": "cs_cb49e07a09ec",
+    "text": "Dnes jdeme ven.",
+    "translation": "Today we are going outside.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dnes%20jdeme%20ven.",
+    "lesson_refs": [
+      "dad-school-2"
+    ]
+  },
+  {
+    "id": "cs_499594aeb22b",
+    "text": "Přineste oblečení.",
+    "translation": "Bring clothes.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=P%C5%99ineste%20oble%C4%8Den%C3%AD.",
+    "lesson_refs": [
+      "dad-school-2"
+    ]
+  },
+  {
+    "id": "cs_b1190bad92b6",
+    "text": "Prosíme o podpis.",
+    "translation": "Please provide a signature.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pros%C3%ADme%20o%20podpis.",
+    "lesson_refs": [
+      "dad-school-2"
+    ]
+  },
+  {
+    "id": "cs_0b5b02b1f186",
+    "text": "Zítra je výlet.",
+    "translation": "Tomorrow is a trip.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Z%C3%ADtra%20je%20v%C3%BDlet.",
+    "lesson_refs": [
+      "dad-school-2"
+    ]
+  },
+  {
+    "id": "cs_c4e7c3297cbe",
+    "text": "To je pejsek.",
+    "translation": "That is a dog.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20je%20pejsek.",
+    "lesson_refs": [
+      "dad-book-3"
+    ]
+  },
+  {
+    "id": "cs_9937b15e49f9",
+    "text": "Pejsek běží.",
+    "translation": "The dog is running.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pejsek%20b%C4%9B%C5%BE%C3%AD.",
+    "lesson_refs": [
+      "dad-book-3"
+    ]
+  },
+  {
+    "id": "cs_557eeb40a91e",
+    "text": "Kočka spí.",
+    "translation": "The cat is sleeping.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Ko%C4%8Dka%20sp%C3%AD.",
+    "lesson_refs": [
+      "dad-book-3"
+    ]
+  },
+  {
+    "id": "cs_6381f5187828",
+    "text": "Kde je myš?",
+    "translation": "Where is the mouse?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20je%20my%C5%A1%3F",
+    "lesson_refs": [
+      "dad-book-3"
+    ]
+  },
+  {
+    "id": "cs_546533601785",
+    "text": "Může si hrát?",
+    "translation": "Can she play?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C5%AF%C5%BEe%20si%20hr%C3%A1t%3F",
+    "lesson_refs": [
+      "dad-playdate-1"
+    ]
+  },
+  {
+    "id": "cs_99bbb346009b",
+    "text": "Jak se jmenuje vaše dítě?",
+    "translation": "What is your child’s name?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jak%20se%20jmenuje%20va%C5%A1e%20d%C3%ADt%C4%9B%3F",
+    "lesson_refs": [
+      "dad-playdate-1"
+    ]
+  },
+  {
+    "id": "cs_82cdbe4825df",
+    "text": "Musíme jít domů.",
+    "translation": "We have to go home.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Mus%C3%ADme%20j%C3%ADt%20dom%C5%AF.",
+    "lesson_refs": [
+      "dad-playdate-1"
+    ]
+  },
+  {
+    "id": "cs_b5116ad925c9",
+    "text": "Kde tady je dobrý spot?",
+    "translation": "Where is a good spot here?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20tady%20je%20dobr%C3%BD%20spot%3F",
+    "lesson_refs": [
+      "skate-spot-1"
+    ]
+  },
+  {
+    "id": "cs_c2e068992fe8",
+    "text": "Kam chodíš jezdit?",
+    "translation": "Where do you go skating?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kam%20chod%C3%AD%C5%A1%20jezdit%3F",
+    "lesson_refs": [
+      "skate-spot-1"
+    ]
+  },
+  {
+    "id": "cs_a68e63070f48",
+    "text": "Je to daleko?",
+    "translation": "Is it far?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%20to%20daleko%3F",
+    "lesson_refs": [
+      "skate-spot-1"
+    ]
+  },
+  {
+    "id": "cs_e909a2336dd7",
+    "text": "Můžu jít s vámi?",
+    "translation": "Can I go with you?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C5%AF%C5%BEu%20j%C3%ADt%20s%20v%C3%A1mi%3F",
+    "lesson_refs": [
+      "skate-spot-1"
+    ]
+  },
+  {
+    "id": "cs_6f97d6c02682",
+    "text": "Hezký!",
+    "translation": "Nice!",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Hezk%C3%BD!",
+    "lesson_refs": [
+      "skate-compliments-1"
+    ]
+  },
+  {
+    "id": "cs_c75f0d1b2af0",
+    "text": "Dobrý trik!",
+    "translation": "Good trick!",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobr%C3%BD%20trik!",
+    "lesson_refs": [
+      "skate-compliments-1"
+    ]
+  },
+  {
+    "id": "cs_d3ec1a05a761",
+    "text": "To bylo čistý.",
+    "translation": "That was clean.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=To%20bylo%20%C4%8Dist%C3%BD.",
+    "lesson_refs": [
+      "skate-compliments-1"
+    ]
+  },
+  {
+    "id": "cs_4d0399b208b3",
+    "text": "Ještě jednou!",
+    "translation": "Again!",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%C5%A1t%C4%9B%20jednou!",
+    "lesson_refs": [
+      "skate-compliments-1"
+    ]
+  },
+  {
+    "id": "cs_dc3ef3ce59de",
+    "text": "Půjdeš zítra jezdit?",
+    "translation": "Will you go skating tomorrow?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=P%C5%AFjde%C5%A1%20z%C3%ADtra%20jezdit%3F",
+    "lesson_refs": [
+      "skate-plans-2"
+    ]
+  },
+  {
+    "id": "cs_c1af4001f105",
+    "text": "V kolik?",
+    "translation": "At what time?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=V%20kolik%3F",
+    "lesson_refs": [
+      "skate-plans-2"
+    ]
+  },
+  {
+    "id": "cs_a699c4db1b22",
+    "text": "Mám čas večer.",
+    "translation": "I have time in the evening.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1m%20%C4%8Das%20ve%C4%8Der.",
+    "lesson_refs": [
+      "skate-plans-2"
+    ]
+  },
+  {
+    "id": "cs_872a68346dd2",
+    "text": "Napíšeme si.",
+    "translation": "We will text each other.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Nap%C3%AD%C5%A1eme%20si.",
+    "lesson_refs": [
+      "skate-plans-2"
+    ]
+  },
+  {
+    "id": "cs_ab0a9e30d349",
+    "text": "Jak dlouho jezdíš?",
+    "translation": "How long have you been skating?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jak%20dlouho%20jezd%C3%AD%C5%A1%3F",
+    "lesson_refs": [
+      "skate-smalltalk-1"
+    ]
+  },
+  {
+    "id": "cs_8f711ee3be8d",
+    "text": "Jezdím dlouho.",
+    "translation": "I have skated for a long time.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jezd%C3%ADm%20dlouho.",
+    "lesson_refs": [
+      "skate-smalltalk-1"
+    ]
+  },
+  {
+    "id": "cs_c4b7e2d0df6f",
+    "text": "Jsem začátečník v češtině.",
+    "translation": "I am a beginner in Czech.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jsem%20za%C4%8D%C3%A1te%C4%8Dn%C3%ADk%20v%20%C4%8De%C5%A1tin%C4%9B.",
+    "lesson_refs": [
+      "skate-smalltalk-1"
+    ]
+  },
+  {
+    "id": "cs_f11c0958bcb6",
+    "text": "Čeština je těžká.",
+    "translation": "Czech is hard.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C4%8Ce%C5%A1tina%20je%20t%C4%9B%C5%BEk%C3%A1.",
+    "lesson_refs": [
+      "skate-smalltalk-1"
+    ]
+  },
+  {
+    "id": "cs_bc5af6e2c06e",
+    "text": "Jméno a příjmení.",
+    "translation": "First name and surname.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Jm%C3%A9no%20a%20p%C5%99%C3%ADjmen%C3%AD.",
+    "lesson_refs": [
+      "residency-personal-1"
+    ]
+  },
+  {
+    "id": "cs_69fd7b0ce122",
+    "text": "Datum narození.",
+    "translation": "Date of birth.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Datum%20narozen%C3%AD.",
+    "lesson_refs": [
+      "residency-personal-1"
+    ]
+  },
+  {
+    "id": "cs_9ade5694dd47",
+    "text": "Státní příslušnost.",
+    "translation": "Nationality.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=St%C3%A1tn%C3%AD%20p%C5%99%C3%ADslu%C5%A1nost.",
+    "lesson_refs": [
+      "residency-personal-1"
+    ]
+  },
+  {
+    "id": "cs_13710105f265",
+    "text": "Adresa pobytu.",
+    "translation": "Residence address.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Adresa%20pobytu.",
+    "lesson_refs": [
+      "residency-personal-1"
+    ]
+  },
+  {
+    "id": "cs_a18abe40e515",
+    "text": "Potřebuju poradit.",
+    "translation": "I need advice/help.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pot%C5%99ebuju%20poradit.",
+    "lesson_refs": [
+      "residency-office-1"
+    ]
+  },
+  {
+    "id": "cs_10e046878c99",
+    "text": "Tady jsou dokumenty.",
+    "translation": "Here are the documents.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Tady%20jsou%20dokumenty.",
+    "lesson_refs": [
+      "residency-office-1"
+    ]
+  },
+  {
+    "id": "cs_edac2e4f38d7",
+    "text": "Kde mám podepsat?",
+    "translation": "Where should I sign?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Kde%20m%C3%A1m%20podepsat%3F",
+    "lesson_refs": [
+      "residency-office-1"
+    ]
+  },
+  {
+    "id": "cs_d131134f862e",
+    "text": "Počkejte tady.",
+    "translation": "Wait here.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Po%C4%8Dkejte%20tady.",
+    "lesson_refs": [
+      "residency-listening-1"
+    ]
+  },
+  {
+    "id": "cs_bf34017f3a99",
+    "text": "Vyplňte formulář.",
+    "translation": "Fill in the form.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Vypl%C5%88te%20formul%C3%A1%C5%99.",
+    "lesson_refs": [
+      "residency-listening-1"
+    ]
+  },
+  {
+    "id": "cs_4101b21a8a89",
+    "text": "Podepište se tady.",
+    "translation": "Sign here.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Podepi%C5%A1te%20se%20tady.",
+    "lesson_refs": [
+      "residency-listening-1"
+    ]
+  },
+  {
+    "id": "cs_c067a4e2a6ad",
+    "text": "Přijďte zítra.",
+    "translation": "Come tomorrow.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=P%C5%99ij%C4%8Fte%20z%C3%ADtra.",
+    "lesson_refs": [
+      "residency-listening-1"
+    ]
+  },
+  {
+    "id": "cs_594f25ef5cc2",
+    "text": "Dobrý den, mám dotaz.",
+    "translation": "Hello, I have a question.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobr%C3%BD%20den%2C%20m%C3%A1m%20dotaz.",
+    "lesson_refs": [
+      "residency-writing-2"
+    ]
+  },
+  {
+    "id": "cs_02e657523c1c",
+    "text": "Potřebuju změnit termín.",
+    "translation": "I need to change the appointment.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Pot%C5%99ebuju%20zm%C4%9Bnit%20term%C3%ADn.",
+    "lesson_refs": [
+      "residency-writing-2"
+    ]
+  },
+  {
+    "id": "cs_92d851427e0c",
+    "text": "Děkuji za odpověď.",
+    "translation": "Thank you for the reply.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=D%C4%9Bkuji%20za%20odpov%C4%9B%C4%8F.",
+    "lesson_refs": [
+      "residency-writing-2"
+    ]
+  },
+  {
+    "id": "cs_6f634816c17d",
+    "text": "S pozdravem, Matt.",
+    "translation": "Regards, Matt.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=S%20pozdravem%2C%20Matt.",
+    "lesson_refs": [
+      "residency-writing-2"
+    ]
+  },
+  {
+    "id": "cs_63eac9956ad7",
+    "text": "Bydlím v Praze s rodinou.",
+    "translation": "I live in Prague with my family.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Bydl%C3%ADm%20v%20Praze%20s%20rodinou.",
+    "lesson_refs": [
+      "residency-a2-speaking-1"
+    ]
+  },
+  {
+    "id": "cs_167d45e3c1b3",
+    "text": "Mám jednu dceru.",
+    "translation": "I have one daughter.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=M%C3%A1m%20jednu%20dceru.",
+    "lesson_refs": [
+      "residency-a2-speaking-1"
+    ]
+  },
+  {
+    "id": "cs_04174d0ece49",
+    "text": "Ve volném čase jezdím na skateboardu.",
+    "translation": "In my free time I skateboard.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Ve%20voln%C3%A9m%20%C4%8Dase%20jezd%C3%ADm%20na%20skateboardu.",
+    "lesson_refs": [
+      "residency-a2-speaking-1"
+    ]
+  },
+  {
+    "id": "cs_143cd9524a4d",
+    "text": "má",
+    "translation": "has",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=m%C3%A1",
+    "lesson_refs": [
+      "sound-vowels-2"
+    ]
+  },
+  {
+    "id": "cs_1382244e1784",
+    "text": "ma",
+    "translation": "ma / informal sound",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=ma",
+    "lesson_refs": [
+      "sound-vowels-2"
+    ]
+  },
+  {
+    "id": "cs_ee27fac6e54c",
+    "text": "pán",
+    "translation": "gentleman",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=p%C3%A1n",
+    "lesson_refs": [
+      "sound-vowels-2"
+    ]
+  },
+  {
+    "id": "cs_bd2bd8216b9c",
+    "text": "pan",
+    "translation": "Mr.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=pan",
+    "lesson_refs": [
+      "sound-vowels-2"
+    ]
+  },
+  {
+    "id": "cs_943db3d78d7a",
+    "text": "strč",
+    "translation": "push / put",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=str%C4%8D",
+    "lesson_refs": [
+      "sound-clusters-1"
+    ]
+  },
+  {
+    "id": "cs_3e85eeab68ee",
+    "text": "čtvrtek",
+    "translation": "Thursday",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=%C4%8Dtvrtek",
+    "lesson_refs": [
+      "sound-clusters-1"
+    ]
+  },
+  {
+    "id": "cs_b3b9bf9f6a8d",
+    "text": "zmrzlina",
+    "translation": "ice cream",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=zmrzlina",
+    "lesson_refs": [
+      "sound-clusters-1"
+    ]
+  },
+  {
+    "id": "cs_a350c0a71c7e",
+    "text": "prst",
+    "translation": "finger",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=prst",
+    "lesson_refs": [
+      "sound-clusters-1"
+    ]
+  },
+  {
+    "id": "cs_bc0dbf36023c",
+    "text": "Dobrý den, co si dáte?",
+    "translation": "Hello, what will you have?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Dobr%C3%BD%20den%2C%20co%20si%20d%C3%A1te%3F",
+    "lesson_refs": [
+      "sound-rhythm-1"
+    ]
+  },
+  {
+    "id": "cs_323b51a6a46d",
+    "text": "Ještě něco?",
+    "translation": "Anything else?",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%C5%A1t%C4%9B%20n%C4%9Bco%3F",
+    "lesson_refs": [
+      "sound-rhythm-1"
+    ]
+  },
+  {
+    "id": "cs_4038801a46c8",
+    "text": "Ne, děkuju.",
+    "translation": "No, thank you.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Ne%2C%20d%C4%9Bkuju.",
+    "lesson_refs": [
+      "sound-rhythm-1"
+    ]
+  },
+  {
+    "id": "cs_4fb3f1ceea01",
+    "text": "Je mokro.",
+    "translation": "It is wet.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Je%20mokro.",
+    "lesson_refs": [
+      "skate-weather-1"
+    ]
+  },
+  {
+    "id": "cs_ff306c43b2e3",
+    "text": "Nedá se jezdit.",
+    "translation": "You cannot skate/ride.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=Ned%C3%A1%20se%20jezdit.",
+    "lesson_refs": [
+      "skate-weather-1"
+    ]
+  },
+  {
+    "id": "cs_21671693d6d5",
+    "text": "Přijdu později.",
+    "translation": "I will come later.",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=P%C5%99ijdu%20pozd%C4%9Bji.",
+    "lesson_refs": [
+      "skate-weather-1"
+    ]
+  },
+  {
+    "id": "cs_22673b528641",
+    "text": "chléb",
+    "translation": "bread",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=chl%C3%A9b",
+    "lesson_refs": [
+      "sound-ch-2"
+    ]
+  },
+  {
+    "id": "cs_b6586eada25b",
+    "text": "hodně",
+    "translation": "a lot",
+    "lang": "cs",
+    "provider": "google-translate-proxy",
+    "endpoint": "/api/tts?text=hodn%C4%9B",
+    "lesson_refs": [
+      "sound-ch-2"
+    ]
+  }
+]

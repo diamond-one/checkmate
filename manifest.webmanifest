@@ -1,0 +1,16 @@
+{
+  "name": "CzechMate",
+  "short_name": "CzechMate",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "description": "Prague-life Czech for family, skating, and residency.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

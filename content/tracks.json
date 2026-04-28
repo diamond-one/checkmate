@@ -1,0 +1,38 @@
+[
+  {
+    "id": "daily",
+    "name": "Daily Czech",
+    "emoji": "⚡",
+    "promise": "Tiny recall sessions that build habit without fake learning."
+  },
+  {
+    "id": "prague",
+    "name": "Prague Life",
+    "emoji": "🏙️",
+    "promise": "Cafés, shops, transport, signs, and real city situations."
+  },
+  {
+    "id": "dad",
+    "name": "Dad Czech",
+    "emoji": "🧸",
+    "promise": "Home, playground, children’s books, school, and family phrases."
+  },
+  {
+    "id": "skate",
+    "name": "Skatepark",
+    "emoji": "🛹",
+    "promise": "Casual Czech for meeting people and talking about skating."
+  },
+  {
+    "id": "residency",
+    "name": "Residency",
+    "emoji": "📝",
+    "promise": "A1/A2 personal information, forms, questions, listening, and speaking."
+  },
+  {
+    "id": "sound",
+    "name": "Pronunciation",
+    "emoji": "🔊",
+    "promise": "ř, ch, vowel length, stress, and Czech rhythm."
+  }
+]

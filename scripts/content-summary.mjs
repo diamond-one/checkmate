@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const lessons = JSON.parse(fs.readFileSync('content/lessons.json', 'utf8'));
+const roleplays = JSON.parse(fs.readFileSync('content/roleplays.json', 'utf8'));
+const fuzzy = JSON.parse(fs.readFileSync('content/fuzzy_dictionary.json', 'utf8'));
+const tracks = Object.groupBy ? Object.groupBy(lessons, l => l.track) : lessons.reduce((a,l)=>((a[l.track]??=[]).push(l),a),{});
+console.log('CzechMate content summary');
+console.log('Lessons:', lessons.length);
+console.log('Phrases:', lessons.reduce((n,l)=>n+l.phrases.length,0));
+console.log('Roleplays:', roleplays.length);
+console.log('Fuzzy entries:', fuzzy.length);
+for (const [track, items] of Object.entries(tracks)) console.log(`${track}: ${items.length} lessons`);
